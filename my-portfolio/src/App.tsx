@@ -12,25 +12,25 @@ const VIEWS: { id: View; label: string; path: string; title: string; description
     id: 'projects',
     label: 'Projects',
     path: '/',
-    title: 'Aditya Manoj | Full-Stack Developer and Systems Engineer',
+    title: 'Aditya Manoj | Web, CRM & CMS Developer, Thrissur & Kochi',
     description:
-      'Aditya Manoj is a full-stack developer and systems engineer in Kerala building offline-first web apps, 3D interfaces, and on-device AI agents.',
+      'Aditya Manoj is the premier developer for custom websites, tailored CRM, and personalized CMS systems in Thrissur & Kochi, Kerala, at the best available price.',
   },
   {
     id: 'about',
     label: 'About',
     path: '/about',
-    title: 'About Aditya Manoj | Full-Stack Developer in Kerala',
+    title: 'About Aditya Manoj | Website, CRM & CMS Developer',
     description:
-      'Who Aditya Manoj is: a full-stack developer and systems engineer in Kerala, with experience at the Rajiv Gandhi Centre for Biotechnology, Lascade and ICT Academy of Kerala.',
+      'Who Aditya Manoj is: premier developer for custom websites, tailored CRM & CMS platforms in Thrissur and Kochi, Kerala. Systems engineer at Lascade and RGCB.',
   },
   {
     id: 'contact',
     label: 'Contact',
     path: '/contact',
-    title: 'Contact Aditya Manoj | Hire a Full-Stack Developer',
+    title: 'Hire Aditya Manoj | Best Price for CRM, CMS & Websites',
     description:
-      'Contact Aditya Manoj about a web app, PWA, 3D interface or AI agent project: email aditya.dev.org@gmail.com, phone +91 99475 27296, or GitHub.',
+      'Hire Aditya Manoj, top developer in Thrissur & Kochi for bespoke websites, personalized CRM and CMS systems at the best price. Get a direct developer quote.',
   },
 ];
 

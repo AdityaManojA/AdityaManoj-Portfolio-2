@@ -53,6 +53,16 @@ npm run dev
 
 ## 3. Projects Catalog (Ordered for Showcase)
 
+### 0. Hytz — Creative & Marketing Studio
+> **Digital Presence & Interactive 3D Web Platform** | **Full-Stack Engineering & Design:** **ADITYA MANOJ**
+
+- **Category**: `Projects`
+- **Year**: `2026`
+- **Live URL**: [https://hytz.co.in/](https://hytz.co.in/)
+- **Image Filename**: `Hytz.png` (16:10 pristine capture of interactive constellation stage)
+- **Tags**: `React`, `Three.js`, `Vite`, `Framer Motion`, `PWA`, `Tailwind CSS`
+- **Portfolio Summary**: Full digital presence and high-performance web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service map, responsive editorial typography, and sub-second edge PWA delivery.
+
 ### 1. ThreadPath Collective
 > **Sustainable Cultural Streetwear & E-Commerce Web Platform** | **Frontend & DevOps:** **ADITYA MANOJ**
 
@@ -369,6 +379,16 @@ export interface Project {
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: 23,
+    title: "Hytz — Creative & Marketing Studio",
+    category: "Projects",
+    year: "2026",
+    description: "High-performance digital presence and interactive web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service network, Framer Motion interactions, and sub-second edge PWA architecture.",
+    tags: ["React", "Three.js", "Vite", "Framer", "PWA", "Tailwind CSS"],
+    image: "./ProjectImages/Hytz.png",
+    link: "https://hytz.co.in/"
+  },
+  {
     id: 8,
     title: "ThreadPath Collective",
     category: "Projects",
@@ -587,7 +607,8 @@ Home tab (`src/components/Hero.tsx`), changed in this pass:
 
 ### Portfolio updates (27 October 2026)
 
-- **Home page six:** ThreadPath Collective, TerraCove and Pixel Spaces in the flagship showcase; The Whisky Business, Levern and IndZita in the case-file drawer (`Hero.tsx` → `selectedSystems = [11, 22, 13]`). The Projects tab follows the order of `PROJECTS_DATA`, with SBAFA and Travel Animator next.
+- **Flagship showcases:** ThreadPath Collective, Hytz Creative Studio, TerraCove, and Pixel Spaces in the flagship showcase (`FlagshipShowcase.tsx`); The Whisky Business, Levern, and IndZita in the case-file drawer (`Hero.tsx` → `selectedSystems = [11, 22, 13]`). The Projects tab follows the order of `PROJECTS_DATA`, led by Hytz, ThreadPath, and TerraCove.
+- **New project addition (Hytz):** Hytz Creative Studio (`id: 23`) added to Flagship Showcase and Projects catalog with pristine 16:10 screenshot (`Hytz.png` and WebP variants in `public/ProjectImages/web/`).
 - **New projects:** TerraCove (`id: 21`) and Levern (`id: 22`). SoloDesk and TaskFlow, which they replace, are removed along with their screenshots. TerraCove's screenshot is a 16:10 capture of its demo workspace (sample data), so the 16:10 flagship frame shows it whole. Levern is mobile-first, so its image puts two phone screens side by side on a plain background.
 - **Dark mode by default:** visitors see dark unless they have switched to light (`DarkModeToggle.tsx`; the page loader in `index.html` follows the same rule).
 - **Interface sounds:** `src/hooks/useUiSounds.ts` plays the eight NFS: Most Wanted front-end effects in `public/sfx/` at 30% volume, spread across kinds of action: terminal sounds on the nav and project filters, "tick" over cards, "boot" when a panel opens, "back" when one closes, "accept" for other clicks. Hover sounds are mouse-only and throttled. There is no background music. The speaker button in the header (`SoundToggle.tsx`) turns sound off.

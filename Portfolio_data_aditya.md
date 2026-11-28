@@ -57,6 +57,20 @@ npm run dev
 
 ## 3. Projects Catalog (Ordered for Showcase)
 
+### 0. Hytz — Creative & Marketing Studio
+> **Digital Presence & Interactive 3D Web Platform** | **Full-Stack Engineering & Design:** **ADITYA MANOJ**
+
+- **Category**: `Projects`
+- **Year**: `2026`
+- **Live URL**: [https://hytz.co.in/](https://hytz.co.in/)
+- **Image Filename**: `Hytz.png` (16:10 pristine capture of interactive constellation stage)
+- **Tags**: `React`, `Three.js`, `Vite`, `Framer Motion`, `PWA`, `Tailwind CSS`
+- **Portfolio Summary**: Full digital presence and high-performance web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service map, responsive editorial typography, and sub-second edge PWA delivery.
+- **Tech Stack & Architecture**:
+  - **Frontend & 3D**: React, Three.js 3D client sphere with interactive touch/drag kinematics, Framer Motion constellation transitions, Tailwind CSS.
+  - **PWA & Edge Performance**: Vite PWA with service worker caching, sub-second edge TTFB, and offline reliability.
+  - **Client Showcase**: Dynamic showcase highlighting campaigns for Netflix, Adani, Asian Paints, JioHotstar, and ZEE5 OTT releases.
+
 ### 1. ThreadPath Collective
 > **Sustainable Cultural Streetwear & E-Commerce Web Platform** | **Frontend & DevOps:** **ADITYA MANOJ**
 
@@ -381,6 +395,16 @@ export interface Project {
 }
 
 export const PROJECTS_DATA: Project[] = [
+  {
+    id: 23,
+    title: "Hytz — Creative & Marketing Studio",
+    category: "Projects",
+    year: "2026",
+    description: "High-performance digital presence and interactive web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service network, Framer Motion interactions, and sub-second edge PWA architecture.",
+    tags: ["React", "Three.js", "Vite", "Framer", "PWA", "Tailwind CSS"],
+    image: "./ProjectImages/Hytz.png",
+    link: "https://hytz.co.in/"
+  },
   {
     id: 8,
     title: "ThreadPath Collective",

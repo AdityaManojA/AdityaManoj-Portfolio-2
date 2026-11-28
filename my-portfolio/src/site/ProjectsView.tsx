@@ -3,9 +3,9 @@ import { PROJECTS_DATA, type Project } from '../data';
 import ProjectPopup from './ProjectPopup';
 
 
-// The projects that lead the page, by id, in this order: ThreadPath, The Whisky Business,
+// The projects that lead the page, by id, in this order: Hytz, ThreadPath, The Whisky Business,
 // Pixel Spaces, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
-const LEAD = [8, 11, 18, 13, 22, 21, 1, 16];
+const LEAD = [23, 8, 11, 18, 13, 22, 21, 1, 16];
 const rank = (p: Project) => {
   const i = LEAD.indexOf(p.id);
   return i === -1 ? LEAD.length : i;

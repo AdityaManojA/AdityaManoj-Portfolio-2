@@ -45,10 +45,10 @@ export default function AboutView({ onContact }: { onContact: () => void }) {
             that hold under load.
           </h1>
           <p className="status mu" data-b="type">
-            I build websites and apps for businesses, from the first idea to launch.
+            Bespoke websites, custom CRM, and personalized CMS systems at the best available price.
           </p>
           <p className="status now mu" data-b="type">
-            Currently building ALFRED Mark VIII, from Kerala
+            Currently building ALFRED Mark VIII, from Thrissur &amp; Kochi, Kerala
           </p>
           <div className="ring">
             <div className="col l">

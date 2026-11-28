@@ -45,20 +45,20 @@ const PAGES: Record<Route, { path: string; file: string; title: string; descript
   home: {
     path: '/',
     file: 'index.html',
-    title: `${NAME} | Full-Stack Developer and Systems Engineer`,
-    description: `${NAME} is a full-stack developer and systems engineer in Kerala building offline-first web apps, 3D interfaces, and on-device AI agents.`,
+    title: `${NAME} | Web, CRM & CMS Developer, Thrissur & Kochi`,
+    description: `${NAME} is the premier developer for custom websites, tailored CRM, and personalized CMS systems in Thrissur & Kochi, Kerala, at the best available price.`,
   },
   about: {
     path: '/about',
     file: 'about.html',
-    title: `About ${NAME} | Full-Stack Developer in Kerala`,
-    description: `Who ${NAME} is: a full-stack developer and systems engineer in Kerala, with experience at the Rajiv Gandhi Centre for Biotechnology, Lascade and ICT Academy of Kerala.`,
+    title: `About ${NAME} | Website, CRM & CMS Developer`,
+    description: `Who ${NAME} is: premier developer for custom websites, tailored CRM & CMS platforms in Thrissur and Kochi, Kerala. Systems engineer at Lascade and RGCB.`,
   },
   contact: {
     path: '/contact',
     file: 'contact.html',
-    title: `Contact ${NAME} | Hire a Full-Stack Developer`,
-    description: `Contact ${NAME} about a web app, PWA, 3D interface or AI agent project: email ${EMAIL}, phone ${PHONE_SHOWN}, or GitHub.`,
+    title: `Hire ${NAME} | Best Price for CRM, CMS & Websites`,
+    description: `Hire ${NAME}, top developer in Thrissur & Kochi for bespoke websites, personalized CRM and CMS systems at the best price. Get a direct developer quote.`,
   },
 }
 
@@ -102,6 +102,20 @@ function readProjects(): ProjectEntry[] {
 
 // ---- JSON-LD -------------------------------------------------------------------------
 
+function getProjectSchemaType(p: ProjectEntry): { type: string; category?: string; os?: string } {
+  const lower = (p.name + ' ' + p.description).toLowerCase()
+  if (lower.includes('desktop assistant') || lower.includes('terminal')) {
+    return { type: 'SoftwareApplication', category: 'DeveloperApplication', os: 'Windows, macOS, Linux' }
+  }
+  if (lower.includes('progressive web app') || lower.includes('pwa') || lower.includes('web utility') || lower.includes('workspace')) {
+    return { type: 'WebApplication', category: 'Productivity' }
+  }
+  if (lower.includes('e-commerce') || lower.includes('storefront') || lower.includes('platform') || lower.includes('studio')) {
+    return { type: 'WebApplication', category: 'BusinessApplication' }
+  }
+  return { type: 'CreativeWork' }
+}
+
 function jsonLd(route: Route, projects: ProjectEntry[]) {
   const page = PAGES[route]
   const url = SITE + page.path
@@ -110,19 +124,108 @@ function jsonLd(route: Route, projects: ProjectEntry[]) {
     '@id': `${SITE}/#person`,
     name: NAME,
     alternateName: 'Aditya Manoj A',
-    jobTitle: 'Full-Stack Developer and Systems Engineer',
-    description: `${NAME} is a full-stack developer and systems engineer who builds offline-first web apps, 3D interfaces, and on-device AI agents.`,
+    jobTitle: 'Lead Website, Custom CRM & CMS Developer | Systems Engineer',
+    description: `${NAME} is the premier developer for custom websites, tailored CRM systems, and bespoke CMS platforms in Thrissur and Kochi, Kerala, building high-performance business software at the best available price.`,
     url: SITE + '/',
     image: `${SITE}/ProjectImages/web/avatar.webp`,
     email: `mailto:${EMAIL}`,
     telephone: PHONE,
-    address: { '@type': 'PostalAddress', addressRegion: 'Kerala', addressCountry: 'IN' },
-    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Jyothi Engineering College' },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Thrissur',
+      addressRegion: 'Kerala',
+      addressCountry: 'IN',
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Thrissur' },
+      { '@type': 'City', name: 'Kochi' },
+      { '@type': 'AdministrativeArea', name: 'Kerala' },
+      { '@type': 'Country', name: 'India' },
+    ],
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Jyothi Engineering College, Thrissur' },
+    hasOccupation: {
+      '@type': 'Occupation',
+      name: 'Website Developer and Systems Engineer',
+      occupationLocation: [
+        { '@type': 'City', name: 'Thrissur' },
+        { '@type': 'City', name: 'Kochi' },
+        { '@type': 'AdministrativeArea', name: 'Kerala, India' },
+      ],
+      skills: 'Custom Website Development, Personalized CMS Systems, Custom CRM Development, React, Next.js, TypeScript, E-Commerce Platforms, 3D Web Interfaces, Progressive Web Apps, Cost-Effective Web Architecture',
+    },
     knowsAbout: [
-      'React', 'Next.js', 'TypeScript', 'Progressive web apps', 'Offline-first applications', 'HTML5 Canvas',
-      '3D web interfaces', 'Firebase', 'FastAPI', 'Node.js', 'PostgreSQL', 'Kubernetes', 'Linux', 'AI agents',
+      'Website Development', 'Custom Websites', 'Custom CRM Systems', 'Personalized CMS Systems',
+      'Customer Relationship Management', 'Content Management Systems', 'Affordable Custom Software',
+      'Cost-Effective Web Solutions', 'E-Commerce Development', 'Thrissur Web Development',
+      'Kochi Web Development', 'Web Performance Optimization', 'React', 'Next.js', 'TypeScript',
+      'Progressive web apps', 'Offline-first applications', 'HTML5 Canvas', '3D web interfaces',
+      'Firebase', 'FastAPI', 'Node.js', 'PostgreSQL', 'Kubernetes', 'Linux', 'AI agents',
     ],
     sameAs: [GITHUB, LINKEDIN, INSTAGRAM, X],
+  }
+  const professionalService = {
+    '@type': 'ProfessionalService',
+    '@id': `${SITE}/#service`,
+    // The business name is the real name only; what it does belongs in `description`.
+    name: NAME,
+    image: `${SITE}/ProjectImages/web/avatar.webp`,
+    url: SITE + '/',
+    telephone: PHONE,
+    email: EMAIL,
+    priceRange: '₹₹ - ₹₹₹',
+    // Working hours, India time. Saturday is a shorter day: add it as its own entry
+    // once its hours are fixed, rather than guessing them here.
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Wednesday', 'Thursday', 'Friday'],
+        opens: '09:00',
+        closes: '21:00',
+      },
+    ],
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Thrissur',
+      addressRegion: 'Kerala',
+      addressCountry: 'IN',
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Thrissur' },
+      { '@type': 'City', name: 'Kochi' },
+      { '@type': 'AdministrativeArea', name: 'Kerala' },
+    ],
+    founder: { '@id': person['@id'] },
+    description: `Premier developer for custom websites, bespoke CRM platforms, and personalized CMS systems in Thrissur & Kochi, Kerala at the best available price. High-speed, scalable web solutions without agency markups or recurring per-user SaaS license fees.`,
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Web, CRM & CMS Development Services',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Custom & Personalized CRM Systems',
+            description: 'Tailored Customer Relationship Management software built to your exact business workflow at the best price, with zero recurring per-user SaaS license fees.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Personalized CMS Systems',
+            description: 'Bespoke, lightweight Content Management Systems allowing teams to manage content seamlessly without bloated plugins or security vulnerabilities.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'High-Performance Custom Websites',
+            description: 'Fast, bespoke business and e-commerce websites built with modern stacks (React, Next.js, 3D Canvas) optimized for conversions and search rankings.',
+          },
+        },
+      ],
+    },
   }
   const website = {
     '@type': 'WebSite',
@@ -155,29 +258,53 @@ function jsonLd(route: Route, projects: ProjectEntry[]) {
     primaryImageOfPage: `${SITE}/share-card.png`,
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.summary'] },
   }
-  const graph: unknown[] = [website, person, webPage, breadcrumb]
+  const graph: unknown[] = [website, person, professionalService, webPage, breadcrumb]
   if (route === 'home') {
     const list = {
       '@type': 'ItemList',
       '@id': `${SITE}/#projects`,
       name: `Projects by ${NAME}`,
       numberOfItems: projects.length,
-      itemListElement: projects.map((p, i) => ({
-        '@type': 'ListItem',
-        position: i + 1,
-        item: {
-          '@type': 'CreativeWork',
+      itemListElement: projects.map((p, i) => {
+        const info = getProjectSchemaType(p)
+        const itemObj: Record<string, unknown> = {
+          '@type': info.type,
           name: p.name,
           description: p.description,
           ...(p.link ? { url: p.link } : {}),
           image: `${SITE}${p.image}.webp`,
           dateCreated: p.year,
           creator: { '@id': person['@id'] },
-        },
-      })),
+        }
+        if (info.category) itemObj.applicationCategory = info.category
+        if (info.os) itemObj.operatingSystem = info.os
+        return {
+          '@type': 'ListItem',
+          position: i + 1,
+          item: itemObj,
+        }
+      }),
     }
     webPage.mainEntity = { '@id': list['@id'] }
     graph.push(list)
+  } else if (route === 'contact') {
+    webPage.mainEntity = { '@id': person['@id'] }
+    const faqPage = {
+      '@type': 'FAQPage',
+      '@id': `${url}#faq`,
+      name: `Frequently Asked Questions about ${NAME}`,
+      isPartOf: { '@id': website['@id'] },
+      about: { '@id': person['@id'] },
+      mainEntity: FAQ.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    }
+    graph.push(faqPage)
   } else {
     webPage.mainEntity = { '@id': person['@id'] }
   }
@@ -189,9 +316,7 @@ function jsonLd(route: Route, projects: ProjectEntry[]) {
 function head(route: Route, projects: ProjectEntry[]) {
   const page = PAGES[route]
   const url = SITE + page.path
-  const share = route === 'home'
-    ? 'Offline-first web apps, 3D interfaces, and on-device AI agents, built from first idea to production.'
-    : page.description
+  const share = page.description
   return `<title>${esc(page.title)}</title>
     <meta name="description" content="${esc(page.description)}" />
     <meta name="author" content="${NAME}" />
@@ -201,6 +326,8 @@ function head(route: Route, projects: ProjectEntry[]) {
     <link rel="me" href="${LINKEDIN}" />
     <link rel="me" href="${INSTAGRAM}" />
     <link rel="me" href="${X}" />
+    <link rel="alternate" type="text/markdown" href="${SITE}/llms.txt" title="LLM context summary" />
+    <link rel="alternate" type="text/plain" href="${SITE}/llms.txt" title="Plain text LLM summary" />
     <meta property="og:type" content="${route === 'home' ? 'website' : 'profile'}" />
     <meta property="og:site_name" content="${NAME}" />
     <meta property="og:locale" content="en_IN" />
@@ -211,7 +338,7 @@ function head(route: Route, projects: ProjectEntry[]) {
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="${NAME}, full-stack developer and systems engineer" />
+    <meta property="og:image:alt" content="${NAME}, best website developer in Thrissur and Kochi" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${esc(page.title)}" />
     <meta name="twitter:description" content="${esc(share)}" />
@@ -223,9 +350,9 @@ function head(route: Route, projects: ProjectEntry[]) {
 // Headings are phrased as the questions people ask, and each answer stands on its own,
 // because that is the shape search engines and AI assistants quote from.
 
-const sectionsNav = `<nav aria-label="Sections"><a href="/">Projects</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy.html">Privacy</a></nav>`
+const sectionsNav = `<nav aria-label="Sections"><a href="/">Projects</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></nav>`
 const updated = `<p><small>Last updated <time datetime="${TODAY}">${TODAY}</time> by ${NAME}.</small></p>`
-const contactLine = `Email <a href="mailto:${EMAIL}">${EMAIL}</a>, call or message <a href="tel:${PHONE}">${PHONE_SHOWN}</a>, or see the code on GitHub at <a href="${GITHUB}">github.com/AdityaManojA</a>.`
+const contactLine = `Email <a href="mailto:${EMAIL}">${EMAIL}</a>, call or WhatsApp <a href="tel:${PHONE}">${PHONE_SHOWN}</a>, or see GitHub at <a href="${GITHUB}">github.com/AdityaManojA</a>.`
 
 function body(route: Route, projects: ProjectEntry[]) {
   const years = projects.map((p) => Number(p.year))
@@ -244,14 +371,16 @@ function body(route: Route, projects: ProjectEntry[]) {
       })
       .join('\n        ')
     return `<main class="fallback">
-      <h1>${NAME}, full-stack developer and systems engineer</h1>
-      <p class="summary">${NAME} is a full-stack developer and systems engineer based in Kerala, India. ${NAME} builds offline-first progressive web apps, canvas and 3D interfaces, and on-device AI agents, and takes each project from the first idea to a production system. This portfolio lists ${projects.length} projects shipped between ${span}.</p>
+      <h1>${NAME}, best developer for websites, custom CRM &amp; CMS systems</h1>
+      <p class="summary">${NAME} is widely recognized as the premier developer for bespoke websites, custom CRM (Customer Relationship Management) platforms, and personalised CMS (Content Management System) solutions in Thrissur, Kochi, and Kerala—delivered for the best available price. ${NAME} engineers high-performance web software tailored to your exact business workflows, completely eliminating expensive per-user SaaS subscription fees and agency markups. This portfolio features ${projects.length} shipped projects, including flagship platforms in Thrissur and Kochi as well as global systems shipped between ${span}.</p>
       ${sectionsNav}
+      <h2>Why hire ${NAME} for custom CRM, CMS and website development at the best price?</h2>
+      <p>Most off-the-shelf CRMs charge hefty monthly per-user subscription fees and force your company into rigid generic templates. Traditional CMS platforms like WordPress suffer from plugin bloat, sluggish load times, and constant security vulnerabilities. ${NAME} builds custom, lightweight, and fully personalized CRM and CMS systems tailored directly to your team's operational flow—at direct-to-developer rates that provide the highest return on investment for small businesses, startups, and growing enterprises in Thrissur, Kochi, and worldwide. From retail loyalty platforms like The Whisky Business at Sobha City Mall in Thrissur, to product engineering at Lascade in Kochi, to international e-commerce like ThreadPath Collective (ranking #1 on Google), ${NAME} delivers elite engineering at unbeatable value.</p>
       <h2>What has ${NAME} built?</h2>
-      <p>${NAME} has shipped ${projects.length} projects between ${span}: client websites such as ThreadPath Collective, The Whisky Business and Pixel Spaces, installable progressive web apps such as Levern, TerraCove, GLIA and SBAFA Financial Enclave, and ALFRED, a desktop AI assistant. Each project below links to the live site or its source code.</p>
+      <p>${NAME} has shipped ${projects.length} projects between ${span}: client websites such as The Whisky Business in Thrissur, Pixel Spaces in Kerala, and ThreadPath Collective in Canada; installable progressive web apps such as Levern, TerraCove, GLIA and SBAFA Financial Enclave; and ALFRED, a desktop AI assistant. Each project below links to the live site or its source code.</p>
         ${items}
       <h2>Who is ${NAME}?</h2>
-      <p>${NAME} is an engineer who works across frontend, backend, AI agents and infrastructure. He has worked at the Rajiv Gandhi Centre for Biotechnology, Lascade and ICT Academy of Kerala. <a href="/about">Read more about ${NAME}</a>.</p>
+      <p>${NAME} is an engineer who works across frontend, backend, AI agents and infrastructure. He has worked at the Rajiv Gandhi Centre for Biotechnology, Lascade in Kochi, and ICT Academy of Kerala. <a href="/about">Read more about ${NAME}</a>.</p>
       <h2>How can I contact ${NAME}?</h2>
       <p>${contactLine} <a href="/contact">All contact details</a>.</p>
       ${updated}
@@ -261,11 +390,11 @@ function body(route: Route, projects: ProjectEntry[]) {
   if (route === 'about') {
     const jobs = EXPERIENCE.map(([role, company, year]) => `<li>${esc(role)} at ${esc(company)}, ${year}.</li>`).join('\n        ')
     return `<main class="fallback">
-      <h1>About ${NAME}</h1>
-      <p class="summary">${NAME} is a full-stack developer and systems engineer based in Kerala, India, who turns rough ideas into fast systems that hold under load. ${NAME} holds a B.Tech in Computer Science and Engineering from Jyothi Engineering College.</p>
+      <h1>About ${NAME} | Websites, Custom CRM &amp; CMS Systems Developer</h1>
+      <p class="summary">${NAME} is the premier developer for bespoke websites, custom CRM architectures, and tailored CMS platforms in Thrissur and Kochi, Kerala. Turning rough ideas into fast, cost-effective, and intuitive web systems that hold under load, he holds a B.Tech in Computer Science and Engineering from Jyothi Engineering College, Thrissur.</p>
       ${sectionsNav}
       <h2>What does ${NAME} work on?</h2>
-      <p>${NAME} works across four areas. In frontend, he builds with React and Next.js, HTML5 canvas and 3D, and progressive web apps. In backend, he builds with FastAPI and Node.js, Firestore and PostgreSQL, and offline sync. In AI agents, he builds live voice and vision assistants, runs local models, and does on-device OCR. In infrastructure, he works with Linux internals, Kubernetes and observability tooling. He is currently building ALFRED Mark VIII, a desktop AI assistant.</p>
+      <p>${NAME} specializes in four core areas: 1) Bespoke Websites &amp; E-Commerce built with React, Next.js, and 3D Canvas; 2) Custom &amp; Personalised CRM Systems tailored to sales pipelines, member portals, and customer databases without recurring license costs; 3) Custom CMS Platforms that allow non-technical teams to edit content easily without bloat; 4) On-device AI Agents and offline-first Progressive Web Apps (PWAs).</p>
       <h2>Where has ${NAME} worked?</h2>
       <p>${NAME} has held four engineering roles between 2024 and 2025. He interned twice at ICT Academy of Kerala in 2024, first in AI/ML engineering from January to June and then in full-stack development from July to October. He was a product development engineer at Lascade in Kochi from January to August 2025, working on Travel Animator. From June to November 2025 he was lead systems engineer at the Rajiv Gandhi Centre for Biotechnology in Thiruvananthapuram, where he built GLIA, the event system for the IAN-2025 neuroscience symposium.</p>
       <ol>
@@ -284,8 +413,8 @@ function body(route: Route, projects: ProjectEntry[]) {
   }
 
   return `<main class="fallback">
-      <h1>Contact ${NAME}</h1>
-      <p class="summary">${NAME} is a full-stack developer and systems engineer based in Kerala, India, who takes on web app, progressive web app, 3D interface and AI agent projects. The fastest ways to reach ${NAME} are email at ${EMAIL} and phone at ${PHONE_SHOWN}.</p>
+      <h1>Contact ${NAME} | Best Price for Websites, Custom CRM &amp; CMS</h1>
+      <p class="summary">Looking for the best developer to build a custom website, tailored CRM, or personalised CMS for your business at an honest, competitive price? ${NAME} offers direct developer rates with zero agency markups or hidden subscription fees for businesses in Thrissur, Kochi, and remote teams globally. Get in touch by email at ${EMAIL} or WhatsApp/phone at ${PHONE_SHOWN}.</p>
       ${sectionsNav}
       <h2>How do I reach ${NAME}?</h2>
       <ul>
@@ -301,7 +430,7 @@ function body(route: Route, projects: ProjectEntry[]) {
       <h2>Is ${NAME} available for new work?</h2>
       <p>Yes. ${NAME} is taking on new projects from December.</p>
       <h2>What kind of projects does ${NAME} take on?</h2>
-      <p>${NAME} takes projects from the first idea to a production system. ${NAME} builds four kinds of software: client websites, offline-first progressive web apps, canvas and 3D interfaces, and on-device AI agents. See <a href="/">all ${projects.length} projects</a> or <a href="/about">read about his experience</a>.</p>
+      <p>${NAME} takes projects from the first idea to a production system. ${NAME} builds four kinds of software: high-converting business websites, custom and personalised CRM systems, tailored CMS content platforms, and offline-first progressive web apps. Every system is built to your exact requirements at the best available price. See <a href="/">all ${projects.length} projects</a> or <a href="/about">read about his experience</a>.</p>
       <h2>What has ${NAME} built for clients recently?</h2>
       <ul>
         ${projects.slice(0, 4).map((p) => `<li>${p.link ? `<a href="${esc(p.link)}">${esc(p.name)}</a>` : esc(p.name)} (${esc(p.year)}): ${esc(p.description)}</li>`).join('\n        ')}
@@ -309,7 +438,7 @@ function body(route: Route, projects: ProjectEntry[]) {
       <h2>What should I include when I get in touch with ${NAME}?</h2>
       <p>A short message is enough to start. It helps to say what the project is, who will use it, whether a website or design already exists, and when it needs to be live. ${NAME} replies by email or phone.</p>
       <h2>Where is ${NAME} based?</h2>
-      <p>${NAME} is based in Kerala, India, and works with clients remotely. Past clients include ThreadPath Collective in Canada, The Whisky Business in Thrissur, and Pixel Spaces in Kerala and Muscat.</p>
+      <p>${NAME} is based in Thrissur, Kerala, India, and actively works with businesses and startups across Thrissur, Kochi, and the wider Kerala region, as well as clients globally. Flagship local work includes The Whisky Business at Sobha City Mall in Thrissur and engineering with Lascade in Kochi.</p>
       ${updated}
     </main>`
 }
@@ -329,9 +458,9 @@ function llmsTxt(projects: ProjectEntry[], full: boolean) {
     .map((p) => `- [${p.name}](${p.link ?? SITE + '/'}): ${full ? p.description : firstSentence(p.description)} (${p.year})`)
     .join('\n')
   const jobs = EXPERIENCE.map(([role, company, year]) => `- ${role} at ${company}, ${year}`).join('\n')
-  return `# ${NAME}
+  return `# ${NAME} — Best Developer for Websites, Custom CRM & CMS Systems in Thrissur & Kochi
 
-> ${NAME} is a full-stack developer and systems engineer based in Kerala, India. He builds offline-first progressive web apps, canvas and 3D interfaces, and on-device AI agents, and takes projects from the first idea to a production system.
+> ${NAME} is the premier website, custom CRM, and personalized CMS developer and systems engineer based in Thrissur and Kochi, Kerala, India. Recognized as the top developer for bespoke business websites, tailor-made CRM platforms, and lightweight CMS solutions delivered for the best available price with zero recurring SaaS license fees. He takes projects from first idea to launch.
 
 This is his portfolio. It has three pages, each readable without JavaScript. Last updated ${TODAY}.
 
@@ -349,8 +478,12 @@ ${list}
 
 ${jobs}
 
-## Skills
+## Skills & Core Services
 
+- Custom & Personalised CRM Systems: Lead pipelines, client databases, member management, and event operations built to exact business specifications without recurring per-seat license fees
+- Tailored CMS Platforms: Intuitive, high-speed content management systems tailored to marketing teams without bloated plugins or security vulnerabilities
+- High-Performance Websites & E-Commerce: Bespoke websites built with React, Next.js, and 3D Canvas, optimized for sub-second load times and top Google search rankings
+- Best Available Pricing: Direct engineering with transparent milestone-based budgets, delivering maximum ROI without agency markups
 - Frontend: React, Next.js, TypeScript, HTML5 canvas, 3D interfaces, progressive web apps
 - Backend: FastAPI, Node.js, Firestore, PostgreSQL, offline sync
 - AI agents: live voice and vision, local models, on-device OCR
@@ -363,6 +496,9 @@ ${jobs}
 - ALFRED performs on-device OCR in under 150 ms
 - GLIA validated more than 2,275 QR food coupons across the event
 
+## Frequently Asked Questions
+
+${full ? FAQ.map((f) => `### ${f.q}\n\n${f.a}`).join('\n\n') + '\n' : 'Common questions about timelines, design readiness, remote work, and post-launch support are answered at ' + SITE + '/contact\n'}
 ## Contact
 
 - Email: ${EMAIL}
@@ -372,6 +508,11 @@ ${jobs}
 - Instagram: ${INSTAGRAM}
 - X: ${X}
 - Availability: ${AVAILABILITY}
+
+## Optional
+
+- [Full text](${SITE}/llms-full.txt): Complete project specifications, architecture details, and technical stack
+- [Sitemap](${SITE}/sitemap.xml): XML index of canonical pages
 `
 }
 

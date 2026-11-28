@@ -28,6 +28,16 @@ export interface Project {
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: 23,
+    title: "Hytz — Creative & Marketing Studio",
+    category: "Projects",
+    year: "2026",
+    description: "High-performance digital presence and interactive web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service network, Framer Motion interactions, and sub-second edge PWA architecture.",
+    tags: ["React", "Three.js", "Vite", "Framer", "PWA", "Tailwind CSS"],
+    image: "./ProjectImages/Hytz.png",
+    link: "https://hytz.co.in/"
+  },
+  {
     id: 8,
     title: "ThreadPath Collective",
     category: "Projects",
@@ -343,6 +353,7 @@ export const SKILLS_DATA = [
       { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
       { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
       { name: "Tailwind CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" },
+      { name: "Three.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" },
       { name: "Canvas", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" }
     ]
   },

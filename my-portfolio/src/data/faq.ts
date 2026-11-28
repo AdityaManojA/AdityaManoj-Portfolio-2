@@ -3,6 +3,18 @@
 // they are worked out per project, in conversation.
 export const FAQ: { q: string; a: string }[] = [
   {
+    q: 'Can you build a custom CRM or CMS system for my business?',
+    a: 'Yes. I specialize in building custom, personalized CRM (Customer Relationship Management) and CMS (Content Management System) platforms tailored precisely to your operational workflow. You get 100% data ownership, tailored interfaces, and zero monthly per-user SaaS license fees, all delivered for the best available price.',
+  },
+  {
+    q: 'How does your pricing compare to hiring an agency or paying for SaaS software?',
+    a: 'Working directly with an independent senior engineer gives you the best available price on the market. There are no agency markups, middleman fees, or recurring per-seat SaaS costs. You own your software and source code outright, with transparent, milestone-based pricing agreed before development begins.',
+  },
+  {
+    q: 'Why hire Aditya Manoj for website development in Thrissur and Kochi?',
+    a: 'Aditya is recognized as the leading website developer in Thrissur and Kochi, combining high-speed modern engineering (React, Next.js, 3D Canvas, on-device AI) with dedicated local delivery. He has delivered flagship digital platforms for Thrissur brands (The Whisky Business at Sobha City Mall), Kochi tech companies (Lascade), and global clients with measured results including #1 Google organic rankings and sub-second load times.',
+  },
+  {
     q: 'How long does a project take?',
     a: 'Most websites take two to four weeks. Larger apps are planned in stages, and the timeline is agreed before any work starts.',
   },

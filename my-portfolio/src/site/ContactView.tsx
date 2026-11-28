@@ -103,7 +103,7 @@ export default function ContactView() {
         </div>
         <Faq />
         <p className="where mu">
-          Based in Kerala, India · <a href="/privacy.html">Privacy</a>
+          Based in Thrissur &amp; Kochi, Kerala, India · <a href="/privacy">Privacy</a>
         </p>
       </section>
     </main>

@@ -2,6 +2,7 @@
 # index and cite it. The AI crawlers are named so their access is explicit, not implied.
 
 User-agent: *
+Disallow:
 Allow: /
 
 # AI search and answer engines
@@ -23,7 +24,10 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
-# AI training crawlers
+User-agent: DuckAssistBot
+Allow: /
+
+# AI training and foundation model crawlers
 User-agent: GPTBot
 Allow: /
 
@@ -36,7 +40,23 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
 User-agent: CCBot
 Allow: /
+
+# LLM context and site summary for AI assistants (https://llmstxt.org)
+# Full plain-text context: https://adityaaa.web.app/llms.txt
+# Expanded context: https://adityaaa.web.app/llms-full.txt
 
 Sitemap: https://adityaaa.web.app/sitemap.xml

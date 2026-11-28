@@ -29,8 +29,22 @@ const FLAGSHIP_ITEMS: FlagshipProject[] = [
     tags: ['React', 'Tailwind CSS', 'AWS', 'CloudFront', 'Framer Motion', 'TypeScript']
   },
   {
+    id: 23,
+    caseTag: 'CASE 02 · CREATIVE STUDIO & 3D INTERACTION',
+    title: 'Hytz Creative Studio',
+    link: 'https://hytz.co.in/',
+    domain: 'hytz.co.in',
+    image: './ProjectImages/Hytz.png',
+    desc: 'Full digital presence and high-performance web platform engineered entirely for an independent creative & marketing studio serving premier brands including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service map, responsive editorial typography, and sub-second edge PWA delivery.',
+    metrics: [
+      { label: '3D Graphics', val: 'Three.js Interactive Sphere' },
+      { label: 'Client Reach', val: 'Netflix · ZEE5 · JioHotstar' }
+    ],
+    tags: ['React', 'Three.js', 'Vite', 'Framer Motion', 'PWA', 'Tailwind CSS']
+  },
+  {
     id: 21,
-    caseTag: 'CASE 02 · FREELANCE OPERATIONS & PWA',
+    caseTag: 'CASE 03 · FREELANCE OPERATIONS & PWA',
     title: 'TerraCove',
     link: 'https://terracove.web.app/',
     domain: 'terracove.web.app',
@@ -44,7 +58,7 @@ const FLAGSHIP_ITEMS: FlagshipProject[] = [
   },
   {
     id: 18,
-    caseTag: 'CASE 03 · CANVAS 2D & EDITORIAL SSG',
+    caseTag: 'CASE 04 · CANVAS 2D & EDITORIAL SSG',
     title: 'Pixel Spaces',
     link: 'https://pixelspaces.web.app/',
     domain: 'pixelspaces.web.app',

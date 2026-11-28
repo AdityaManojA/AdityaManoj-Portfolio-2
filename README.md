@@ -56,6 +56,16 @@ npm run dev
 
 ## 3. Projects Catalog (Ordered for Showcase)
 
+### 0. Hytz — Creative & Marketing Studio
+> **Digital Presence & Interactive 3D Web Platform** | **Full-Stack Engineering & Design:** **ADITYA MANOJ**
+
+- **Category**: `Projects`
+- **Year**: `2026`
+- **Live URL**: [https://hytz.co.in/](https://hytz.co.in/)
+- **Image Filename**: `Hytz.png` (16:10 pristine capture of interactive constellation stage)
+- **Tags**: `React`, `Three.js`, `Vite`, `Framer Motion`, `PWA`, `Tailwind CSS`
+- **Portfolio Summary**: Full digital presence and high-performance web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service map, responsive editorial typography, and sub-second edge PWA delivery.
+
 ### 1. ThreadPath Collective
 - **Category**: `Projects`
 - **Year**: `2025`
@@ -374,6 +384,16 @@ export interface Project {
 }
 
 export const PROJECTS_DATA: Project[] = [
+  {
+    id: 23,
+    title: "Hytz — Creative & Marketing Studio",
+    category: "Projects",
+    year: "2026",
+    description: "High-performance digital presence and interactive web platform engineered entirely for an independent creative & marketing studio serving marquee clients including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service network, Framer Motion interactions, and sub-second edge PWA architecture.",
+    tags: ["React", "Three.js", "Vite", "Framer", "PWA", "Tailwind CSS"],
+    image: "./ProjectImages/Hytz.png",
+    link: "https://hytz.co.in/"
+  },
   {
     id: 8,
     title: "ThreadPath Collective",
