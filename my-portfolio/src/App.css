@@ -4124,9 +4124,12 @@ body {
   color: #10b981;
 }
 
-.browser-viewport-link {
+.browser-viewport-link,
+.browser-viewport-static {
   position: relative;
-  display: block;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: 100%;
   width: 100%;
   min-width: 100%;
   box-sizing: border-box;
@@ -4139,14 +4142,15 @@ body {
   cursor: default;
 }
 
-/* Pinned to the frame's edges with full coverage */
+/* Pinned to the frame's edges with full coverage via CSS Grid */
 .browser-screen-img {
-  position: absolute;
-  inset: 0;
+  grid-area: 1 / 1 / 2 / 2;
   width: 100%;
   height: 100%;
   min-width: 100%;
+  max-width: 100%;
   min-height: 100%;
+  max-height: 100%;
   object-fit: cover;
   object-position: top center;
   display: block;
@@ -4170,8 +4174,7 @@ body {
 }
 
 .browser-screen-glare {
-  position: absolute;
-  inset: 0;
+  grid-area: 1 / 1 / 2 / 2;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, transparent 60%);
   pointer-events: none;
 }
@@ -5155,10 +5158,10 @@ body {
     overscroll-behavior-x: contain;
     overscroll-behavior-y: auto;
     scroll-snap-type: x mandatory;
-    scroll-padding-inline: 2.25rem;
     scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    touch-action: pan-x pan-y;
+    scroll-behavior: smooth;
+    touch-action: pan-y pinch-zoom;
+    will-change: scroll-position;
   }
 
   .swipe-track::-webkit-scrollbar {
@@ -5171,7 +5174,7 @@ body {
     flex: 0 0 calc(100vw - 4.5rem);
     max-width: calc(100vw - 4.5rem);
     scroll-snap-align: center;
-    scroll-snap-stop: normal;
+    scroll-snap-stop: always;
     transition: none !important;
   }
 
@@ -5246,9 +5249,15 @@ body {
   }
 
   /* The flagship's open-panel layout is a desktop idea; on phones every card shows its content. */
-  .swipe-track > .flagship-panel .flagship-panel-body {
+  .swipe-track > .flagship-panel .flagship-panel-body,
+  .swipe-track > .flagship-panel.is-active .flagship-panel-body {
+    position: relative;
+    width: 100%;
     height: 100%;
     align-content: start;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
   }
 
   /* Tap targets: at least 44px */
@@ -5455,24 +5464,39 @@ body {
     max-width: 100%;
   }
 
-  /* Browser viewport on mobile: explicitly full width with true 16:10 aspect ratio.
-     Unconstraining height and eliminating flex column prevents WebKit from collapsing width. */
+  /* Browser viewport on mobile: explicitly full width with true 16:10 aspect ratio and CSS Grid.
+     Grid eliminates WebKit/Safari absolute aspect-ratio sizing bug. */
   .flagship-panel .browser-mockup-frame {
     display: block;
     width: 100%;
   }
 
-  .flagship-panel .browser-viewport-link {
-    display: block;
+  .flagship-panel .browser-viewport-link,
+  .flagship-panel .browser-viewport-static {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 100%;
     width: 100%;
     min-width: 100%;
+    max-width: 100%;
     box-sizing: border-box;
     aspect-ratio: 16 / 10;
     height: auto;
     max-height: none;
+    overflow: hidden;
   }
 
   .flagship-panel .browser-screen-img {
+    grid-area: 1 / 1 / 2 / 2;
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
     animation: none;
     transform: none;
     transition: none;

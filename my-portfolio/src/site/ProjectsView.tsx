@@ -39,7 +39,7 @@ function webImage(path: string, size: 'sm' | 'full') {
 const PREVIEWS = new Set(['Hytz', 'Threadpath', 'Whisky', 'Pixel Spaces', 'Indzita', 'SBAFA', 'CsvtoJson']);
 // Browsers keep these files for a week under the same name. Raise this number whenever the
 // previews are re-recorded or re-encoded, so every visitor fetches the new ones.
-const PREVIEW_VERSION = 3;
+const PREVIEW_VERSION = 4;
 const previewVideo = (path: string) =>
   PREVIEWS.has(baseName(path)) ? `/ProjectImages/previews/${encodeURIComponent(baseName(path))}.mp4?v=${PREVIEW_VERSION}` : null;
 

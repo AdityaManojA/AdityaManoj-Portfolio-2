@@ -32,12 +32,13 @@ export default function SwipeDots({ targetRef, count, label, active: controlled,
         rafId = 0;
         const currentTrack = targetRef.current;
         if (!currentTrack) return;
-        const first = currentTrack.firstElementChild as HTMLElement | null;
+        const first = currentTrack.children[0] as HTMLElement | null;
         if (!first) return;
-        const cardWidth = first.offsetWidth;
-        if (cardWidth <= 0) return;
-        // Mobile swipe-track gap is 0.875rem (14px)
-        const step = cardWidth + 14;
+        const second = currentTrack.children[1] as HTMLElement | null;
+        const step = second && second.offsetLeft > first.offsetLeft
+          ? second.offsetLeft - first.offsetLeft
+          : first.offsetWidth + 14;
+        if (step <= 0) return;
         const best = Math.max(0, Math.min(count - 1, Math.round(currentTrack.scrollLeft / step)));
         setActive((prev) => {
           if (prev !== best) {

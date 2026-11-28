@@ -301,6 +301,8 @@ export default function FlagshipShowcase() {
                           className="browser-screen-img"
                           loading="eager"
                           decoding="async"
+                          width={1920}
+                          height={1200}
                         />
                         <div className="browser-screen-glare" />
                       </a>
@@ -312,6 +314,8 @@ export default function FlagshipShowcase() {
                           className="browser-screen-img"
                           loading="eager"
                           decoding="async"
+                          width={1920}
+                          height={1200}
                         />
                         <div className="browser-screen-glare" />
                       </div>
