@@ -4045,11 +4045,12 @@ body {
 .flagship-stage-visual {
   position: relative;
   width: 100%;
+  max-width: 540px;
+  justify-self: end;
 }
 
 .browser-mockup-frame {
-  display: flex;
-  flex-direction: column;
+  display: block;
   width: 100%;
   box-sizing: border-box;
   border-radius: 1.25rem;
@@ -4131,7 +4132,6 @@ body {
   box-sizing: border-box;
   overflow: hidden;
   aspect-ratio: 16 / 10;
-  max-height: 290px;
   background: #090a0f;
 }
 
@@ -4139,12 +4139,10 @@ body {
   cursor: default;
 }
 
-/* Pinned to the frame's edges: iOS Safari can't resolve height: 100% against an aspect-ratio box
-   with a max-height, and falls back to the image's own ratio, leaving a dark strip at the side. */
+/* Pinned to the frame's edges with full coverage */
 .browser-screen-img {
   position: absolute;
-  top: 0;
-  left: 0;
+  inset: 0;
   width: 100%;
   height: 100%;
   min-width: 100%;
@@ -5155,10 +5153,12 @@ body {
     overflow-x: auto;
     overflow-y: hidden;
     overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
     scroll-snap-type: x mandatory;
     scroll-padding-inline: 2.25rem;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
   }
 
   .swipe-track::-webkit-scrollbar {
@@ -5171,7 +5171,8 @@ body {
     flex: 0 0 calc(100vw - 4.5rem);
     max-width: calc(100vw - 4.5rem);
     scroll-snap-align: center;
-    scroll-snap-stop: always;
+    scroll-snap-stop: normal;
+    transition: none !important;
   }
 
   /* Cards off to the side would otherwise wait for their vertical reveal; show them as-is. */
@@ -5451,17 +5452,30 @@ body {
   .flagship-panel .flagship-stage-visual {
     min-width: 0;
     width: 100%;
+    max-width: 100%;
   }
 
-  /* Browser viewport on mobile: explicitly full width with a clean responsive height.
-     Disarming aspect-ratio on mobile prevents Safari from collapsing the width via max-height math. */
+  /* Browser viewport on mobile: explicitly full width with true 16:10 aspect ratio.
+     Unconstraining height and eliminating flex column prevents WebKit from collapsing width. */
+  .flagship-panel .browser-mockup-frame {
+    display: block;
+    width: 100%;
+  }
+
   .flagship-panel .browser-viewport-link {
+    display: block;
     width: 100%;
     min-width: 100%;
     box-sizing: border-box;
-    aspect-ratio: unset;
-    height: clamp(140px, 42vw, 175px);
-    max-height: 175px;
+    aspect-ratio: 16 / 10;
+    height: auto;
+    max-height: none;
+  }
+
+  .flagship-panel .browser-screen-img {
+    animation: none;
+    transform: none;
+    transition: none;
   }
 
   .flagship-panel .browser-header-bar {

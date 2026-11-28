@@ -36,7 +36,7 @@ function webImage(path: string, size: 'sm' | 'full') {
 // Sites with a recorded scroll-through (scripts/capture-previews.mjs), keyed by the
 // screenshot's file name. The video plays over the screenshot on hover, or on a phone
 // while the tile is the one in focus.
-const PREVIEWS = new Set(['Threadpath', 'Whisky', 'Pixel Spaces', 'Indzita', 'SBAFA', 'CsvtoJson']);
+const PREVIEWS = new Set(['Hytz', 'Threadpath', 'Whisky', 'Pixel Spaces', 'Indzita', 'SBAFA', 'CsvtoJson']);
 // Browsers keep these files for a week under the same name. Raise this number whenever the
 // previews are re-recorded or re-encoded, so every visitor fetches the new ones.
 const PREVIEW_VERSION = 3;
@@ -369,7 +369,7 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
               tabIndex={-1}
               className="cd"
               aria-label={`Jump to ${shortName(p)}`}
-              style={{ backgroundImage: `url("${webImage(p.image, 'sm')}")` }}
+              style={{ backgroundImage: `url("${p.id === 23 ? '/ProjectImages/web/Hytz-logo-sm.webp' : webImage(p.image, 'sm')}")` }}
               onPointerEnter={() => setCaption(`${shortName(p)}, ${p.year}`)}
               onPointerLeave={() => setCaption(CAPTION)}
               onFocus={() => setCaption(`${shortName(p)}, ${p.year}`)}

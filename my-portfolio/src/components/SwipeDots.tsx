@@ -25,29 +25,35 @@ export default function SwipeDots({ targetRef, count, label, active: controlled,
     const track = targetRef.current;
     if (!track) return;
 
+    let rafId = 0;
     const onScroll = () => {
-      const centre = track.scrollLeft + track.clientWidth / 2;
-      let best = 0;
-      let bestDist = Infinity;
-      Array.from(track.children).forEach((child, i) => {
-        const el = child as HTMLElement;
-        const dist = Math.abs(el.offsetLeft + el.offsetWidth / 2 - centre);
-        if (dist < bestDist) {
-          bestDist = dist;
-          best = i;
-        }
-      });
-      setActive((prev) => {
-        if (prev !== best) {
-          onChange?.(best);
-        }
-        return best;
+      if (rafId) return;
+      rafId = requestAnimationFrame(() => {
+        rafId = 0;
+        const currentTrack = targetRef.current;
+        if (!currentTrack) return;
+        const first = currentTrack.firstElementChild as HTMLElement | null;
+        if (!first) return;
+        const cardWidth = first.offsetWidth;
+        if (cardWidth <= 0) return;
+        // Mobile swipe-track gap is 0.875rem (14px)
+        const step = cardWidth + 14;
+        const best = Math.max(0, Math.min(count - 1, Math.round(currentTrack.scrollLeft / step)));
+        setActive((prev) => {
+          if (prev !== best) {
+            onChange?.(best);
+          }
+          return best;
+        });
       });
     };
 
     track.addEventListener('scroll', onScroll, { passive: true });
-    return () => track.removeEventListener('scroll', onScroll);
-  }, [targetRef, onChange]);
+    return () => {
+      track.removeEventListener('scroll', onScroll);
+      if (rafId) cancelAnimationFrame(rafId);
+    };
+  }, [targetRef, onChange, count]);
 
   const goTo = (i: number) => {
     if (onSelect) {

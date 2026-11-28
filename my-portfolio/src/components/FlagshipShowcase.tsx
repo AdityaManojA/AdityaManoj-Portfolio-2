@@ -20,7 +20,7 @@ const FLAGSHIP_ITEMS: FlagshipProject[] = [
     title: 'ThreadPath Collective',
     link: 'https://threadpathcollective.ca/',
     domain: 'threadpathcollective.ca',
-    image: './ProjectImages/Threadpath.png',
+    image: './ProjectImages/web/Threadpath.webp',
     desc: 'Bespoke full-featured e-commerce platform and inventory tracking system for a sustainable Canadian cultural streetwear label. Built with dynamic coordinate layouts, responsive catalog filtering, Framer Motion transitions, and low-latency global delivery orchestrated via AWS Cloud Functions and Amazon CloudFront CDN.',
     metrics: [
       { label: 'Global Edge CDN', val: 'Amazon CloudFront & S3' },
@@ -34,7 +34,7 @@ const FLAGSHIP_ITEMS: FlagshipProject[] = [
     title: 'Hytz Creative Studio',
     link: 'https://hytz.co.in/',
     domain: 'hytz.co.in',
-    image: './ProjectImages/Hytz.png',
+    image: './ProjectImages/web/Hytz.webp',
     desc: 'Full digital presence and high-performance web platform engineered entirely for an independent creative & marketing studio serving premier brands including Netflix, Adani, ZEE5, JioHotstar, and Sony LIV. Features an interactive Three.js 3D client sphere, dynamic constellation service map, responsive editorial typography, and sub-second edge PWA delivery.',
     metrics: [
       { label: '3D Graphics', val: 'Three.js Interactive Sphere' },
@@ -48,7 +48,7 @@ const FLAGSHIP_ITEMS: FlagshipProject[] = [
     title: 'TerraCove',
     link: 'https://terracove.web.app/',
     domain: 'terracove.web.app',
-    image: './ProjectImages/TerraCove.png',
+    image: './ProjectImages/web/TerraCove.webp',
     desc: 'A calm, all-in-one workspace for independent professionals, from the first brief to the final invoice. Unifies clients, projects, tasks, notes and a calendar with approvals, reports & invoicing and data connections, behind Google sign-in, an installable PWA shell and a sandboxed local demo workspace.',
     metrics: [
       { label: 'Workspace', val: 'Clients · Projects · Invoices' },
@@ -62,7 +62,7 @@ const FLAGSHIP_ITEMS: FlagshipProject[] = [
     title: 'Pixel Spaces',
     link: 'https://pixelspaces.web.app/',
     domain: 'pixelspaces.web.app',
-    image: './ProjectImages/Pixel Spaces.png',
+    image: './ProjectImages/web/Pixel Spaces.webp',
     desc: 'Bespoke high-performance web platform for an international architectural visualisation and interior design studio. Engineered with an interactive HTML5 Canvas pixel-resolve hero stage, CSS sticky stacking service decks, Sharp automated multi-resolution WebP pipeline, and Firebase Firestore review moderation.',
     metrics: [
       { label: 'Interactive Hero', val: 'HTML5 Canvas Pixel-Resolve' },
@@ -95,6 +95,8 @@ export default function FlagshipShowcase() {
 
   useEffect(() => {
     const update = () => {
+      // On mobile / tablet, layout is a native horizontal swipe track; skip pin calculations and style queries
+      if (window.innerWidth <= 991) return;
       const gallery = galleryRef.current;
       const root = document.documentElement;
       const geo = getPinGeometry();
@@ -131,6 +133,7 @@ export default function FlagshipShowcase() {
     // CSS gives them scroll-margin-top equal to the stage's pin offset, so snapping to
     // an anchor lands the pinned stage exactly on that project.
     const placeSnaps = () => {
+      if (window.innerWidth <= 991) return;
       const geo = getPinGeometry();
       snapRefs.current.forEach((el, i) => {
         if (!el) return;
