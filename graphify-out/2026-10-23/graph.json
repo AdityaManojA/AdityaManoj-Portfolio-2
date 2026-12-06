@@ -17,19 +17,6 @@
       "source_location": "L4"
     },
     {
-      "id": "my_portfolio_src_components_lightcycle_trailpoint",
-      "label": "TrailPoint",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "App.tsx",
-      "file_type": "code",
-      "norm_label": "trailpoint",
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L27"
-    },
-    {
       "id": "my_portfolio_src_components_projectcard_projectcardprops",
       "label": "ProjectCardProps",
       "_callable": true,
@@ -82,19 +69,6 @@
       "source_location": "L16"
     },
     {
-      "id": "my_portfolio_src_components_exploremodal_exploremodalprops",
-      "label": "ExploreModalProps",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "exploremodalprops",
-      "source_file": "my-portfolio/src/components/ExploreModal.tsx",
-      "source_location": "L4"
-    },
-    {
       "id": "my_portfolio_src_components_flagshipshowcase_flagshipproject",
       "label": "FlagshipProject",
       "_callable": true,
@@ -108,19 +82,6 @@
       "source_location": "L4"
     },
     {
-      "id": "my_portfolio_src_components_handbookmodal_handbookmodalprops",
-      "label": "HandbookModalProps",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbookmodalprops",
-      "source_file": "my-portfolio/src/components/HandbookModal.tsx",
-      "source_location": "L5"
-    },
-    {
       "id": "my_portfolio_src_components_hero_heroprops",
       "label": "HeroProps",
       "_callable": true,
@@ -132,6 +93,19 @@
       "norm_label": "heroprops",
       "source_file": "my-portfolio/src/components/Hero.tsx",
       "source_location": "L47"
+    },
+    {
+      "id": "my_portfolio_src_components_heromotion_countupprops",
+      "label": "CountUpProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Hero.tsx",
+      "file_type": "code",
+      "norm_label": "countupprops",
+      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
+      "source_location": "L33"
     },
     {
       "id": "my_portfolio_src_components_landingguide_pt",
@@ -160,13 +134,117 @@
       "source_location": "L3"
     },
     {
+      "id": "my_portfolio_src_components_driftcar_driftsettings",
+      "label": "DriftSettings",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "driftsettings",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L33"
+    },
+    {
+      "id": "my_portfolio_src_components_driftcar_markpoint",
+      "label": "MarkPoint",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "markpoint",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L31"
+    },
+    {
+      "id": "my_portfolio_src_components_driftcar_puff",
+      "label": "Puff",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "puff",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L30"
+    },
+    {
+      "id": "my_portfolio_src_components_driftgarage_garagesettings",
+      "label": "GarageSettings",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "garagesettings",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_rect",
+      "label": "Rect",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "rect",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_vehicle",
+      "label": "Vehicle",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "vehicle",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "my_portfolio_src_components_exploremodal_exploremodalprops",
+      "label": "ExploreModalProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "exploremodalprops",
+      "source_file": "my-portfolio/src/components/ExploreModal.tsx",
+      "source_location": "L4"
+    },
+    {
+      "id": "my_portfolio_src_components_handbookmodal_handbookmodalprops",
+      "label": "HandbookModalProps",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbookmodalprops",
+      "source_file": "my-portfolio/src/components/HandbookModal.tsx",
+      "source_location": "L5"
+    },
+    {
       "id": "my_portfolio_src_data_handbookdata_handbookquestion",
       "label": "HandbookQuestion",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
       "file_type": "code",
       "norm_label": "handbookquestion",
       "source_file": "my-portfolio/src/data/handbookData.ts",
@@ -178,25 +256,24 @@
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
       "file_type": "code",
       "norm_label": "handbooksection",
       "source_file": "my-portfolio/src/data/handbookData.ts",
       "source_location": "L1"
     },
     {
-      "id": "my_portfolio_src_components_heromotion_countupprops",
-      "label": "CountUpProps",
+      "id": "my_portfolio_src_app_app",
+      "label": "App()",
       "_callable": true,
-      "_callable_class": true,
       "_origin": "ast",
-      "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
+      "community": 0,
+      "community_name": "App.tsx",
       "file_type": "code",
-      "norm_label": "countupprops",
-      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
-      "source_location": "L33"
+      "norm_label": "app()",
+      "source_file": "my-portfolio/src/App.tsx",
+      "source_location": "L18"
     },
     {
       "id": "my_portfolio_src_components_about_about",
@@ -220,6 +297,18 @@
       "file_type": "code",
       "norm_label": "contact()",
       "source_file": "my-portfolio/src/components/Contact.tsx",
+      "source_location": "L4"
+    },
+    {
+      "id": "my_portfolio_src_components_darkmodetoggle_darkmodetoggle",
+      "label": "DarkModeToggle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "darkmodetoggle()",
+      "source_file": "my-portfolio/src/components/DarkModeToggle.tsx",
       "source_location": "L4"
     },
     {
@@ -269,18 +358,6 @@
       "norm_label": "header()",
       "source_file": "my-portfolio/src/components/Header.tsx",
       "source_location": "L10"
-    },
-    {
-      "id": "my_portfolio_src_components_lightcycle_lightcycle",
-      "label": "LightCycle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "App.tsx",
-      "file_type": "code",
-      "norm_label": "lightcycle()",
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L29"
     },
     {
       "id": "my_portfolio_src_components_projectcard_projectcard",
@@ -367,30 +444,6 @@
       "source_location": "L10"
     },
     {
-      "id": "my_portfolio_src_components_darkmodetoggle_darkmodetoggle",
-      "label": "DarkModeToggle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "darkmodetoggle()",
-      "source_file": "my-portfolio/src/components/DarkModeToggle.tsx",
-      "source_location": "L4"
-    },
-    {
-      "id": "my_portfolio_src_components_exploremodal_exploremodal",
-      "label": "ExploreModal()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "exploremodal()",
-      "source_file": "my-portfolio/src/components/ExploreModal.tsx",
-      "source_location": "L10"
-    },
-    {
       "id": "my_portfolio_src_components_flagshipshowcase_flagshipshowcase",
       "label": "FlagshipShowcase()",
       "_callable": true,
@@ -413,18 +466,6 @@
       "norm_label": "panposition()",
       "source_file": "my-portfolio/src/components/FlagshipShowcase.tsx",
       "source_location": "L67"
-    },
-    {
-      "id": "my_portfolio_src_components_handbookmodal_handbookmodal",
-      "label": "HandbookModal()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbookmodal()",
-      "source_file": "my-portfolio/src/components/HandbookModal.tsx",
-      "source_location": "L12"
     },
     {
       "id": "my_portfolio_src_components_hero_hero",
@@ -451,6 +492,42 @@
       "source_location": "L8"
     },
     {
+      "id": "my_portfolio_src_components_heromotion_countup",
+      "label": "CountUp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Hero.tsx",
+      "file_type": "code",
+      "norm_label": "countup()",
+      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
+      "source_location": "L42"
+    },
+    {
+      "id": "my_portfolio_src_components_heromotion_prefersreducedmotion",
+      "label": "prefersReducedMotion()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Hero.tsx",
+      "file_type": "code",
+      "norm_label": "prefersreducedmotion()",
+      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
+      "source_location": "L3"
+    },
+    {
+      "id": "my_portfolio_src_components_heromotion_rotatingword",
+      "label": "RotatingWord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Hero.tsx",
+      "file_type": "code",
+      "norm_label": "rotatingword()",
+      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
+      "source_location": "L7"
+    },
+    {
       "id": "my_portfolio_src_components_landingguide_landingguide",
       "label": "LandingGuide()",
       "_callable": true,
@@ -475,64 +552,184 @@
       "source_location": "L18"
     },
     {
+      "id": "my_portfolio_src_components_driftcar_driftcar",
+      "label": "DriftCar()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "driftcar()",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L35"
+    },
+    {
+      "id": "my_portfolio_src_components_driftcar_driftcar_wake",
+      "label": "wake()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "wake()",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L349"
+    },
+    {
+      "id": "my_portfolio_src_components_driftgarage_driftgarage",
+      "label": "DriftGarage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "driftgarage()",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L57"
+    },
+    {
+      "id": "my_portfolio_src_components_driftgarage_loadsettings",
+      "label": "loadSettings()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "loadsettings()",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "my_portfolio_src_components_driftgarage_toggle",
+      "label": "Toggle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "toggle()",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L47"
+    },
+    {
+      "id": "my_portfolio_src_components_driftgarage_vehiclecard",
+      "label": "VehicleCard()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "vehiclecard()",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L23"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_drawpreview",
+      "label": "drawPreview()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "drawpreview()",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L479"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_drawtaillights",
+      "label": "drawTailLights()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "drawtaillights()",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L473"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_drawtyres",
+      "label": "drawTyres()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "drawtyres()",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L457"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_getvehicle",
+      "label": "getVehicle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "getvehicle()",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L452"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_glassgradient",
+      "label": "glassGradient()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "glassgradient()",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "my_portfolio_src_components_vehicles_shade",
+      "label": "shade()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "shade()",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "my_portfolio_src_components_exploremodal_exploremodal",
+      "label": "ExploreModal()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "exploremodal()",
+      "source_file": "my-portfolio/src/components/ExploreModal.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "my_portfolio_src_components_handbookmodal_handbookmodal",
+      "label": "HandbookModal()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbookmodal()",
+      "source_file": "my-portfolio/src/components/HandbookModal.tsx",
+      "source_location": "L12"
+    },
+    {
       "id": "my_portfolio_src_hooks_useswipetoclose_useswipetoclose",
       "label": "useSwipeToClose()",
       "_callable": true,
       "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
       "file_type": "code",
       "norm_label": "useswipetoclose()",
       "source_file": "my-portfolio/src/hooks/useSwipeToClose.ts",
       "source_location": "L11"
-    },
-    {
-      "id": "my_portfolio_src_components_heromotion_countup",
-      "label": "CountUp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "code",
-      "norm_label": "countup()",
-      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
-      "source_location": "L42"
-    },
-    {
-      "id": "my_portfolio_src_components_heromotion_prefersreducedmotion",
-      "label": "prefersReducedMotion()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "code",
-      "norm_label": "prefersreducedmotion()",
-      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
-      "source_location": "L3"
-    },
-    {
-      "id": "my_portfolio_src_components_heromotion_rotatingword",
-      "label": "RotatingWord()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "code",
-      "norm_label": "rotatingword()",
-      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
-      "source_location": "L7"
-    },
-    {
-      "id": "my_portfolio_src_app_app",
-      "label": "App()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "app()",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L18"
     },
     {
       "id": "my_portfolio_src_app",
@@ -568,6 +765,17 @@
       "source_location": "L1"
     },
     {
+      "id": "my_portfolio_src_components_darkmodetoggle",
+      "label": "DarkModeToggle.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "darkmodetoggle.tsx",
+      "source_file": "my-portfolio/src/components/DarkModeToggle.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "my_portfolio_src_components_footer",
       "label": "Footer.tsx",
       "_origin": "ast",
@@ -599,28 +807,6 @@
       "norm_label": "header.tsx",
       "source_file": "my-portfolio/src/components/Header.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "my_portfolio_src_components_lightcycle",
-      "label": "LightCycle.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "App.tsx",
-      "file_type": "code",
-      "norm_label": "lightcycle.tsx",
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "my_portfolio_src_components_lightcycle_dirs",
-      "label": "DIRS",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "App.tsx",
-      "file_type": "code",
-      "norm_label": "dirs",
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L10"
     },
     {
       "id": "my_portfolio_src_components_projectcard",
@@ -722,6 +908,17 @@
       "source_location": "L215"
     },
     {
+      "id": "my_portfolio_src_data_index_images",
+      "label": "IMAGES",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "images",
+      "source_file": "my-portfolio/src/data/index.ts",
+      "source_location": "L3"
+    },
+    {
       "id": "my_portfolio_src_data_index_projects_data",
       "label": "PROJECTS_DATA",
       "_origin": "ast",
@@ -775,6 +972,39 @@
       "norm_label": "timeline_data",
       "source_file": "my-portfolio/src/data/index.ts",
       "source_location": "L254"
+    },
+    {
+      "id": "my_portfolio_src_main",
+      "label": "main.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "App.tsx",
+      "file_type": "code",
+      "norm_label": "main.tsx",
+      "source_file": "my-portfolio/src/main.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "App.tsx",
+      "file_type": "concept",
+      "norm_label": "react",
+      "source_file": "my-portfolio/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "ref_react_dom",
+      "label": "react-dom",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "App.tsx",
+      "file_type": "concept",
+      "norm_label": "react-dom",
+      "source_file": "my-portfolio/package.json",
+      "source_location": "L14"
     },
     {
       "id": "alfred_mk_viii",
@@ -1977,6 +2207,18 @@
       "source_location": "L348"
     },
     {
+      "id": "my_portfolio_readme_9_site_implementation_release_handoff",
+      "label": "9. Site Implementation & Release Handoff",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "9. site implementation & release handoff",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L545"
+    },
+    {
       "id": "my_portfolio_readme_about_me_long_bio",
       "label": "About Me (Long Bio)",
       "_origin": "ast",
@@ -1999,6 +2241,42 @@
       "norm_label": "aditya manoj \u2014 master portfolio data package",
       "source_file": "my-portfolio/README.md",
       "source_location": "L1"
+    },
+    {
+      "id": "my_portfolio_readme_build_and_handoff",
+      "label": "Build and handoff",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "build and handoff",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L585"
+    },
+    {
+      "id": "my_portfolio_readme_commands",
+      "label": "Commands",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "commands",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L551"
+    },
+    {
+      "id": "my_portfolio_readme_google_search_console",
+      "label": "Google Search Console",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "google search console",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L611"
     },
     {
       "id": "my_portfolio_readme_hero_tagline",
@@ -2037,26 +2315,76 @@
       "source_location": "L7"
     },
     {
-      "id": "my_portfolio_src_components_darkmodetoggle",
-      "label": "DarkModeToggle.tsx",
+      "id": "my_portfolio_readme_owner_actions_before_launch",
+      "label": "Owner actions before launch",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "darkmodetoggle.tsx",
-      "source_file": "my-portfolio/src/components/DarkModeToggle.tsx",
-      "source_location": "L1"
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "owner actions before launch",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L634"
     },
     {
-      "id": "my_portfolio_src_components_exploremodal",
-      "label": "ExploreModal.tsx",
+      "id": "my_portfolio_readme_privacy_cookies_consent_and_legal_readiness",
+      "label": "Privacy, cookies, consent, and legal readiness",
       "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "exploremodal.tsx",
-      "source_file": "my-portfolio/src/components/ExploreModal.tsx",
-      "source_location": "L1"
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "privacy, cookies, consent, and legal readiness",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L620"
+    },
+    {
+      "id": "my_portfolio_readme_release_checklist",
+      "label": "Release checklist",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "release checklist",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L583"
+    },
+    {
+      "id": "my_portfolio_readme_seo_and_search_readiness",
+      "label": "SEO and search readiness",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "seo and search readiness",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L597"
+    },
+    {
+      "id": "my_portfolio_readme_verification_evidence",
+      "label": "Verification evidence",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "verification evidence",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L576"
+    },
+    {
+      "id": "my_portfolio_readme_what_the_site_is",
+      "label": "What the site is",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Aditya Manoj \u2014 Master Portfolio Data Package",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "what the site is",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L547"
     },
     {
       "id": "my_portfolio_src_components_flagshipshowcase",
@@ -2079,17 +2407,6 @@
       "norm_label": "flagship_items",
       "source_file": "my-portfolio/src/components/FlagshipShowcase.tsx",
       "source_location": "L16"
-    },
-    {
-      "id": "my_portfolio_src_components_handbookmodal",
-      "label": "HandbookModal.tsx",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbookmodal.tsx",
-      "source_file": "my-portfolio/src/components/HandbookModal.tsx",
-      "source_location": "L1"
     },
     {
       "id": "my_portfolio_src_components_hero",
@@ -2136,6 +2453,17 @@
       "source_location": "L1"
     },
     {
+      "id": "my_portfolio_src_components_heromotion",
+      "label": "HeroMotion.tsx",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Hero.tsx",
+      "file_type": "code",
+      "norm_label": "heromotion.tsx",
+      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "my_portfolio_src_components_landingguide",
       "label": "LandingGuide.tsx",
       "_origin": "ast",
@@ -2158,81 +2486,16 @@
       "source_location": "L1"
     },
     {
-      "id": "my_portfolio_src_data_handbookdata",
-      "label": "handbookData.ts",
+      "id": "my_portfolio_readme_landing_page_redesign_october_2026",
+      "label": "Landing page redesign (October 2026)",
       "_origin": "ast",
       "community": 12,
       "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbookdata.ts",
-      "source_file": "my-portfolio/src/data/handbookData.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "my_portfolio_src_data_handbookdata_handbook_foundations",
-      "label": "HANDBOOK_FOUNDATIONS",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbook_foundations",
-      "source_file": "my-portfolio/src/data/handbookData.ts",
-      "source_location": "L41"
-    },
-    {
-      "id": "my_portfolio_src_data_handbookdata_handbook_meta",
-      "label": "HANDBOOK_META",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbook_meta",
-      "source_file": "my-portfolio/src/data/handbookData.ts",
-      "source_location": "L33"
-    },
-    {
-      "id": "my_portfolio_src_data_handbookdata_handbook_questions",
-      "label": "HANDBOOK_QUESTIONS",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "handbook_questions",
-      "source_file": "my-portfolio/src/data/handbookData.ts",
-      "source_location": "L379"
-    },
-    {
-      "id": "my_portfolio_src_data_index_images",
-      "label": "IMAGES",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "images",
-      "source_file": "my-portfolio/src/data/index.ts",
-      "source_location": "L3"
-    },
-    {
-      "id": "my_portfolio_src_hooks_useswipetoclose",
-      "label": "useSwipeToClose.ts",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "code",
-      "norm_label": "useswipetoclose.ts",
-      "source_file": "my-portfolio/src/hooks/useSwipeToClose.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "ref_react",
-      "label": "react",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Hero.tsx",
-      "file_type": "concept",
-      "norm_label": "react",
-      "source_file": "my-portfolio/package.json",
-      "source_location": "L13"
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "landing page redesign (october 2026)",
+      "source_file": "my-portfolio/README.md",
+      "source_location": "L561"
     },
     {
       "id": "readme",
@@ -2499,147 +2762,125 @@
       "source_location": "L244"
     },
     {
-      "id": "my_portfolio_src_components_heromotion",
-      "label": "HeroMotion.tsx",
+      "id": "my_portfolio_src_components_driftcar",
+      "label": "DriftCar.tsx",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
+      "community_name": "DriftGarage.tsx",
       "file_type": "code",
-      "norm_label": "heromotion.tsx",
-      "source_file": "my-portfolio/src/components/HeroMotion.tsx",
+      "norm_label": "driftcar.tsx",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
       "source_location": "L1"
     },
     {
-      "id": "my_portfolio_readme_9_site_implementation_release_handoff",
-      "label": "9. Site Implementation & Release Handoff",
+      "id": "my_portfolio_src_components_driftcar_dirs",
+      "label": "DIRS",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "9. site implementation & release handoff",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L545"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "dirs",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L15"
     },
     {
-      "id": "my_portfolio_readme_build_and_handoff",
-      "label": "Build and handoff",
+      "id": "my_portfolio_src_components_driftgarage",
+      "label": "DriftGarage.tsx",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "build and handoff",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L585"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "driftgarage.tsx",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L1"
     },
     {
-      "id": "my_portfolio_readme_commands",
-      "label": "Commands",
+      "id": "my_portfolio_src_components_driftgarage_defaults",
+      "label": "DEFAULTS",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "commands",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L551"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "defaults",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L12"
     },
     {
-      "id": "my_portfolio_readme_google_search_console",
-      "label": "Google Search Console",
+      "id": "my_portfolio_src_components_vehicles",
+      "label": "vehicles.ts",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "google search console",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L611"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "vehicles.ts",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L1"
     },
     {
-      "id": "my_portfolio_readme_landing_page_redesign_october_2026",
-      "label": "Landing page redesign (October 2026)",
+      "id": "my_portfolio_src_components_vehicles_bike",
+      "label": "bike",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "landing page redesign (october 2026)",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L561"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "bike",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L199"
     },
     {
-      "id": "my_portfolio_readme_owner_actions_before_launch",
-      "label": "Owner actions before launch",
+      "id": "my_portfolio_src_components_vehicles_coupe",
+      "label": "coupe",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "owner actions before launch",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L634"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "coupe",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L54"
     },
     {
-      "id": "my_portfolio_readme_privacy_cookies_consent_and_legal_readiness",
-      "label": "Privacy, cookies, consent, and legal readiness",
+      "id": "my_portfolio_src_components_vehicles_default_vehicle",
+      "label": "DEFAULT_VEHICLE",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "privacy, cookies, consent, and legal readiness",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L620"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "default_vehicle",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L450"
     },
     {
-      "id": "my_portfolio_readme_release_checklist",
-      "label": "Release checklist",
+      "id": "my_portfolio_src_components_vehicles_formula",
+      "label": "formula",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "release checklist",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L583"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "formula",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L128"
     },
     {
-      "id": "my_portfolio_readme_seo_and_search_readiness",
-      "label": "SEO and search readiness",
+      "id": "my_portfolio_src_components_vehicles_truck",
+      "label": "truck",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "seo and search readiness",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L597"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "truck",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L378"
     },
     {
-      "id": "my_portfolio_readme_verification_evidence",
-      "label": "Verification evidence",
+      "id": "my_portfolio_src_components_vehicles_vehicles",
+      "label": "VEHICLES",
       "_origin": "ast",
       "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "verification evidence",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L576"
-    },
-    {
-      "id": "my_portfolio_readme_what_the_site_is",
-      "label": "What the site is",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "9. Site Implementation & Release Handoff",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "what the site is",
-      "source_file": "my-portfolio/README.md",
-      "source_location": "L547"
+      "community_name": "DriftGarage.tsx",
+      "file_type": "code",
+      "norm_label": "vehicles",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L449"
     },
     {
       "id": "my_portfolio_tsconfig",
@@ -2673,17 +2914,6 @@
       "norm_label": "references",
       "source_file": "my-portfolio/tsconfig.json",
       "source_location": "L3"
-    },
-    {
-      "id": "tailwindcss",
-      "label": "tailwindcss",
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "tailwind.config.js",
-      "confidence": "EXTRACTED",
-      "file_type": "code",
-      "norm_label": "tailwindcss",
-      "source_file": "tailwindcss"
     },
     {
       "id": "my_portfolio_tailwind_config",
@@ -2960,6 +3190,83 @@
       "norm_label": "include",
       "source_file": "my-portfolio/tsconfig.app.json",
       "source_location": "L27"
+    },
+    {
+      "id": "my_portfolio_src_components_exploremodal",
+      "label": "ExploreModal.tsx",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "exploremodal.tsx",
+      "source_file": "my-portfolio/src/components/ExploreModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "my_portfolio_src_components_handbookmodal",
+      "label": "HandbookModal.tsx",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbookmodal.tsx",
+      "source_file": "my-portfolio/src/components/HandbookModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "my_portfolio_src_data_handbookdata",
+      "label": "handbookData.ts",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbookdata.ts",
+      "source_file": "my-portfolio/src/data/handbookData.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "my_portfolio_src_data_handbookdata_handbook_foundations",
+      "label": "HANDBOOK_FOUNDATIONS",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbook_foundations",
+      "source_file": "my-portfolio/src/data/handbookData.ts",
+      "source_location": "L41"
+    },
+    {
+      "id": "my_portfolio_src_data_handbookdata_handbook_meta",
+      "label": "HANDBOOK_META",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbook_meta",
+      "source_file": "my-portfolio/src/data/handbookData.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "my_portfolio_src_data_handbookdata_handbook_questions",
+      "label": "HANDBOOK_QUESTIONS",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "handbook_questions",
+      "source_file": "my-portfolio/src/data/handbookData.ts",
+      "source_location": "L379"
+    },
+    {
+      "id": "my_portfolio_src_hooks_useswipetoclose",
+      "label": "useSwipeToClose.ts",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "HandbookModal.tsx",
+      "file_type": "code",
+      "norm_label": "useswipetoclose.ts",
+      "source_file": "my-portfolio/src/hooks/useSwipeToClose.ts",
+      "source_location": "L1"
     },
     {
       "id": "portfolio_data_aditya",
@@ -3272,17 +3579,6 @@
       "source_location": "L4"
     },
     {
-      "id": "my_portfolio_src_main",
-      "label": "main.tsx",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "main.tsx",
-      "source_file": "my-portfolio/src/main.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "my_portfolio_vite_config",
       "label": "vite.config.ts",
       "_origin": "ast",
@@ -3369,17 +3665,6 @@
       "norm_label": "postcss",
       "source_file": "my-portfolio/package.json",
       "source_location": "L27"
-    },
-    {
-      "id": "ref_react_dom",
-      "label": "react-dom",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "react-dom",
-      "source_file": "my-portfolio/package.json",
-      "source_location": "L14"
     },
     {
       "id": "ref_tailwindcss",
@@ -3970,11 +4255,23 @@
       "type": "external"
     },
     {
-      "id": "my_portfolio_src_tron",
-      "label": "my_portfolio_src_tron",
+      "id": "my_portfolio_src_index",
+      "label": "my_portfolio_src_index",
       "_origin": "semantic",
       "community": 0,
       "community_name": "App.tsx",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "my_portfolio_src_index",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "my_portfolio_src_tron",
+      "label": "my_portfolio_src_tron",
+      "_origin": "semantic",
+      "community": 21,
+      "community_name": "my_portfolio_src_tron",
       "external": true,
       "file_type": "concept",
       "norm_label": "my_portfolio_src_tron",
@@ -3982,19 +4279,90 @@
       "type": "external"
     },
     {
-      "id": "my_portfolio_src_index",
-      "label": "my_portfolio_src_index",
-      "_origin": "semantic",
-      "community": 4,
-      "community_name": "package.json",
+      "id": "my_portfolio_src_drift_car",
+      "label": "my_portfolio_src_drift_car",
+      "community": 0,
+      "community_name": "App.tsx",
       "external": true,
       "file_type": "concept",
-      "norm_label": "my_portfolio_src_index",
+      "norm_label": "my_portfolio_src_drift_car",
       "source_file": "",
       "type": "external"
     }
   ],
   "links": [
+    {
+      "source": "my_portfolio_src_components_driftcar_driftcar",
+      "target": "my_portfolio_src_components_vehicles_drawtyres",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L279",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar_driftcar",
+      "target": "my_portfolio_src_components_vehicles_drawtaillights",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar_driftcar",
+      "target": "my_portfolio_src_components_vehicles_getvehicle",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage_loadsettings",
+      "target": "my_portfolio_src_components_vehicles_getvehicle",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage_vehiclecard",
+      "target": "my_portfolio_src_components_vehicles_drawpreview",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage_vehiclecard",
+      "target": "my_portfolio_src_components_vehicles_getvehicle",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
     {
       "source": "my_portfolio_src_components_exploremodal_exploremodal",
       "target": "my_portfolio_src_hooks_useswipetoclose_useswipetoclose",
@@ -4053,6 +4421,42 @@
       "context": "call",
       "source_file": "my-portfolio/src/components/HeroMotion.tsx",
       "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles_drawpreview",
+      "target": "my_portfolio_src_components_vehicles_drawtyres",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L494",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles_drawpreview",
+      "target": "my_portfolio_src_components_vehicles_drawtaillights",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L496",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar_driftcar",
+      "target": "my_portfolio_src_components_driftcar_driftcar_wake",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L349",
       "weight": 1.0
     },
     {
@@ -4273,42 +4677,6 @@
     },
     {
       "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_gallery_gallery",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L10",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_timeline_timeline",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L11",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_services_services",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L12",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
       "target": "my_portfolio_src_components_footer_detailedfooter",
       "relation": "imports",
       "_origin": "ast",
@@ -4333,18 +4701,6 @@
     },
     {
       "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_scrolltotop_scrolltotop",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
       "target": "my_portfolio_src_components_handbookmodal_handbookmodal",
       "relation": "imports",
       "_origin": "ast",
@@ -4357,7 +4713,7 @@
     },
     {
       "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_lightcycle_lightcycle",
+      "target": "my_portfolio_src_components_driftgarage_driftgarage",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -4365,78 +4721,6 @@
       "context": "import",
       "source_file": "my-portfolio/src/App.tsx",
       "source_location": "L16",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_header_header",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L4",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_hero_hero",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L5",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_projects_projects",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_skills_skills",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L7",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_about_about",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L8",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_contact_contact",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/App.tsx",
-      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -4497,6 +4781,126 @@
       "context": "import",
       "source_file": "my-portfolio/src/components/DarkModeToggle.tsx",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_vehicles_drawtaillights",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_vehicles_drawtyres",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_vehicles_getvehicle",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_vehicles_vehicle",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftcar_driftcar",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftcar_driftsettings",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_vehicles_default_vehicle",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_vehicles_drawpreview",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_vehicles_getvehicle",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_vehicles_vehicles",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -5077,7 +5481,7 @@
     },
     {
       "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_components_lightcycle",
+      "target": "my_portfolio_src_components_driftgarage",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -5089,7 +5493,7 @@
     },
     {
       "source": "my_portfolio_src_app",
-      "target": "my_portfolio_src_tron",
+      "target": "my_portfolio_src_drift_car",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -5229,6 +5633,66 @@
       "context": "import",
       "source_file": "my-portfolio/src/components/DarkModeToggle.tsx",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "ref_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_vehicles",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "ref_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftcar",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_vehicles",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -5528,18 +5992,6 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "my-portfolio/src/components/LandingGuide.tsx",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_components_lightcycle",
-      "target": "ref_react",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
       "source_location": "L1",
       "weight": 1.0
     },
@@ -7175,6 +7627,127 @@
       "weight": 1.0
     },
     {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_driftcar_dirs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_driftcar_puff",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_driftcar_markpoint",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_driftcar_driftsettings",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftcar",
+      "target": "my_portfolio_src_components_driftcar_driftcar",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftCar.tsx",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_defaults",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_loadsettings",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_vehiclecard",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_toggle",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_driftgarage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_garagesettings",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
       "source": "my_portfolio_src_components_exploremodal",
       "target": "my_portfolio_src_components_exploremodal_exploremodal",
       "relation": "contains",
@@ -7439,39 +8012,6 @@
       "weight": 1.0
     },
     {
-      "source": "my_portfolio_src_components_lightcycle",
-      "target": "my_portfolio_src_components_lightcycle_dirs",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L10",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_components_lightcycle",
-      "target": "my_portfolio_src_components_lightcycle_trailpoint",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L27",
-      "weight": 1.0
-    },
-    {
-      "source": "my_portfolio_src_components_lightcycle",
-      "target": "my_portfolio_src_components_lightcycle_lightcycle",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "my-portfolio/src/components/LightCycle.tsx",
-      "source_location": "L29",
-      "weight": 1.0
-    },
-    {
       "source": "my_portfolio_src_components_projectcard",
       "target": "my_portfolio_src_components_projectcard_projectcard",
       "relation": "contains",
@@ -7601,6 +8141,160 @@
       "confidence_score": 1.0,
       "source_file": "my-portfolio/src/components/Timeline.tsx",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_formula",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_bike",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L199",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_shade",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_truck",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L378",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_glassgradient",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_vehicles",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L449",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_default_vehicle",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L450",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_getvehicle",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L452",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_drawtyres",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L457",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_drawtaillights",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L473",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_drawpreview",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L479",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_coupe",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_rect",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "my_portfolio_src_components_vehicles",
+      "target": "my_portfolio_src_components_vehicles_vehicle",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "my-portfolio/src/components/vehicles.ts",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -8891,13 +9585,16 @@
       "weight": 1.0
     },
     {
-      "source": "my_portfolio_tailwind_config",
-      "target": "tailwindcss",
-      "relation": "dynamic_import",
+      "source": "my_portfolio_src_components_driftgarage_driftgarage",
+      "target": "my_portfolio_src_components_driftgarage_loadsettings",
+      "relation": "indirect_call",
       "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "my-portfolio/tailwind.config.js"
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "my-portfolio/src/components/DriftGarage.tsx",
+      "source_location": "L61",
+      "weight": 1.0
     },
     {
       "source": "my_portfolio_readme_landing_page_redesign_october_2026",
@@ -9321,5 +10018,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "6935d6d9d968e839ae65890a59c280e1a3d82689"
+  "built_at_commit": "4a17c87061e90d63e0e5e221ee26092b5ec671bc"
 }

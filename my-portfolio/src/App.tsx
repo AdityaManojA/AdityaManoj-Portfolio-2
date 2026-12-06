@@ -65,11 +65,17 @@ export default function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    // Keep the tab title, description and canonical URL in step with the view on screen.
+    // Keep the tab title, description, canonical URL and social share tags in step with the active view.
     const current = VIEWS.find((v) => v.id === view)!;
+    const url = `https://adityaaa.web.app${current.path}`;
     document.title = current.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', current.description);
-    document.querySelector('link[rel="canonical"]')?.setAttribute('href', window.location.origin + current.path);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', url);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', current.title);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', current.description);
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', url);
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', current.title);
+    document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', current.description);
   }, [view]);
 
   const go = useCallback((next: View) => {

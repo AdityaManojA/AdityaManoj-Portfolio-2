@@ -102,9 +102,10 @@ export default function ContactView() {
           ))}
         </div>
         <Faq />
-        <p className="where mu">
-          Based in Thrissur &amp; Kochi, Kerala, India · <a href="/privacy">Privacy</a>
-        </p>
+        <footer className="where mu">
+          Based in Thrissur &amp; Kochi, Kerala, India &middot; Direct-developer pricing for custom websites, CRM &amp; CMS &middot;{' '}
+          <a href="/">Projects</a> &middot; <a href="/about">About</a> &middot; <a href="/privacy">Privacy</a>
+        </footer>
       </section>
     </main>
   );

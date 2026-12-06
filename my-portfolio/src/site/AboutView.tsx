@@ -119,6 +119,14 @@ export default function AboutView({ onContact }: { onContact: () => void }) {
           <button type="button" className="cta" data-b="fade" onClick={onContact}>
             Get in touch
           </button>
+          <footer className="foot mu" data-b="fade">
+            <span>Web, Custom CRM &amp; CMS Developer &middot; Thrissur &amp; Kochi, Kerala</span>
+            <nav aria-label="Footer">
+              <a href="/">Projects</a>
+              <a href="/contact">Contact</a>
+              <a href="/privacy">Privacy</a>
+            </nav>
+          </footer>
         </section>
       </SwarmStage>
     </main>

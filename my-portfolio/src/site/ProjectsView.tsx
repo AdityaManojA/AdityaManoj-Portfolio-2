@@ -4,8 +4,8 @@ import ProjectPopup from './ProjectPopup';
 
 
 // The projects that lead the page, by id, in this order: Hytz, ThreadPath, The Whisky Business,
-// Pixel Spaces, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
-const LEAD = [23, 8, 11, 18, 13, 22, 21, 1, 16];
+// Pixel Spaces, Aesthetic Content Scheduler, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
+const LEAD = [23, 8, 11, 18, 24, 13, 22, 21, 1, 16];
 const rank = (p: Project) => {
   const i = LEAD.indexOf(p.id);
   return i === -1 ? LEAD.length : i;
@@ -387,17 +387,28 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
         </p>
       </div>
 
-      <h1 className="lead sf">I build websites and apps that work as hard as the business behind them.</h1>
+      <h1 className="lead sf">
+        I build custom websites, CRM &amp; CMS systems that work as hard as the business behind them.
+      </h1>
+      <p className="lead-sub mu">
+        Aditya Manoj &middot; Web, Custom CRM &amp; Tailored CMS Developer in Thrissur &amp; Kochi, Kerala &middot; Direct-to-developer pricing
+      </p>
 
       <div className="grid" ref={grid}>
-        {PROJECTS.map((p) => {
+        {PROJECTS.map((p, i) => {
           const video = previewVideo(p.image);
           const body = (
             <>
               <div className="im">
                 <picture>
                   {hasPhoneCapture(p) && <source media={PHONE_WIDTH} srcSet={phoneImage(p.image)} />}
-                  <img src={webImage(p.image, 'full')} alt={`${shortName(p)} screenshot`} loading="lazy" decoding="async" />
+                  <img
+                    src={webImage(p.image, 'full')}
+                    alt={`${shortName(p)} — ${subtitle(p)} built by Aditya Manoj`}
+                    loading={i < 2 ? 'eager' : 'lazy'}
+                    fetchPriority={i === 0 ? 'high' : undefined}
+                    decoding="async"
+                  />
                 </picture>
                 {video && (
                   <video
@@ -446,6 +457,30 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
         })}
       </div>
 
+      <section className="seo-band" aria-label="Services in Thrissur and Kochi">
+        <h2 className="k mu">Custom Software &amp; Web Development &middot; Thrissur, Kochi &amp; Worldwide</h2>
+        <div className="seo-grid">
+          <article className="seo-card">
+            <h3 className="sf">Custom Websites &amp; E-Commerce</h3>
+            <p className="mu">
+              Bespoke React, Next.js, and 3D websites engineered for sub-second load times and top Google search rankings across Thrissur, Kochi, and global markets.
+            </p>
+          </article>
+          <article className="seo-card">
+            <h3 className="sf">Custom &amp; Personalised CRM</h3>
+            <p className="mu">
+              Tailor-made lead pipelines, customer loyalty portals, and member databases built around your exact operations with zero recurring per-seat SaaS fees.
+            </p>
+          </article>
+          <article className="seo-card">
+            <h3 className="sf">Tailored CMS &amp; Direct Pricing</h3>
+            <p className="mu">
+              Lightweight Content Management Systems with 100% source code ownership, delivered at the best available direct-to-developer price without agency markups.
+            </p>
+          </article>
+        </div>
+      </section>
+
       {/* The list ends under the thumb on a phone, so the next step is right there. */}
       <div className="end">
         <p className="avail">Taking projects from December</p>
@@ -461,6 +496,15 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
         >
           Get in touch
         </a>
+        <footer className="foot mu">
+          <span>Aditya Manoj &middot; Thrissur &amp; Kochi, Kerala, India</span>
+          <nav aria-label="Footer">
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/privacy">Privacy</a>
+            <a href="/llms.txt">llms.txt</a>
+          </nav>
+        </footer>
       </div>
 
       <ProjectPopup

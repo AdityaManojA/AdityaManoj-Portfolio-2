@@ -84,7 +84,8 @@ button:focus-visible, a:focus-visible { outline: 1px solid var(--sel); outline-o
   .for-mouse { display: none; }
   .for-touch { display: inline; }
 }
-.lead { text-align: center; padding: 26px 20px 34px; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.15; max-width: 22em; margin: 0 auto; text-wrap: balance; }
+.lead { text-align: center; padding: 26px 20px 10px; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.15; max-width: 24em; margin: 0 auto; text-wrap: balance; }
+.lead-sub { text-align: center; padding: 0 20px 32px; font-size: 12px; max-width: 60ch; margin: 0 auto; text-wrap: balance; }
 
 /* Projects: grid */
 /* Six columns: a tile takes three, the first client project takes the whole row, and the
@@ -170,11 +171,26 @@ html:has(.pop[open]) { overflow: hidden; }
 .pop-q blockquote { margin: 0; font-size: 20px; line-height: 1.2; }
 .pop-q figcaption { margin-top: 6px; font-size: 12px; }
 .pop-d { margin-top: 16px; font-size: 13px; line-height: 1.55; }
+.pop-secret {
+  margin: 0; font-size: 13px; line-height: 1.4;
+  padding: 9px 14px; border-radius: 999px; border: 1px dashed var(--ln);
+  background: rgba(255, 255, 255, 0.03);
+}
 .pop .cta { display: inline-block; margin-top: 0; }
 .pop :focus-visible { outline: 1px solid var(--sel); outline-offset: 2px; }
 
+/* Services strip & footer */
+.seo-band { max-width: 980px; margin: 0 auto; padding: 10px 20px 56px; border-top: 1px solid var(--ln); }
+.seo-band .k { padding-top: 32px; text-align: center; }
+.seo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.seo-card h3 { font-size: 21px; line-height: 1.2; margin-bottom: 8px; }
+.seo-card p { font-size: 12.5px; line-height: 1.55; }
+.foot { margin-top: 44px; font-size: 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.foot nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.foot a { text-decoration: underline; text-underline-offset: 3px; }
+
 /* End of the list: one line and the way to get in touch. */
-.end { display: flex; flex-direction: column; align-items: center; padding: 30px 20px calc(110px + env(safe-area-inset-bottom, 0px)); text-align: center; }
+.end { display: flex; flex-direction: column; align-items: center; padding: 30px 20px calc(90px + env(safe-area-inset-bottom, 0px)); text-align: center; }
 .end .sf { font-size: clamp(34px, 6vw, 64px); line-height: 1.05; }
 .end .cta { margin-top: 26px; }
 
@@ -341,7 +357,10 @@ html.loader-active .contact, html.loader-active .contact * , html.loader-active 
 
   /* One project per row, edge to edge. The tile in the middle of the screen is lit and
      the rest sit back, so scrolling reads as moving a spotlight down the list. */
-  .lead { font-size: clamp(24px, 7vw, 30px); padding: 24px 22px 34px; }
+  .lead { font-size: clamp(24px, 7vw, 30px); padding: 24px 22px 10px; }
+  .lead-sub { padding: 0 22px 30px; font-size: 12.5px; }
+  .seo-band { padding: 8px 18px 40px; }
+  .seo-grid { grid-template-columns: 1fr; gap: 22px; }
   /* Two columns: a tile takes both, and the last two utilities sit side by side. */
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 8px; padding: 0 0 70px; }
   .tile, .tile.big:first-child, .tile.small { grid-column: span 2; }

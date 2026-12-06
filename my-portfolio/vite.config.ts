@@ -30,7 +30,7 @@ const AVAILABILITY = 'Taking projects from December'
 const TODAY = new Date().toISOString().slice(0, 10)
 
 // The same lead order the page uses (see LEAD in src/site/ProjectsView.tsx).
-const LEAD = [8, 11, 18, 13, 22, 21, 1, 16]
+const LEAD = [23, 8, 11, 18, 24, 13, 22, 21, 1, 16]
 
 const EXPERIENCE = [
   ['Lead systems engineer, GLIA Event OS', 'Rajiv Gandhi Centre for Biotechnology', '2025'],
@@ -71,6 +71,7 @@ interface ProjectEntry {
   name: string
   year: string
   description: string
+  tags: string[]
   link?: string
   image: string
 }
@@ -82,6 +83,8 @@ function readProjects(): ProjectEntry[] {
   const projects = [...block.matchAll(/\{\s*id: (\d+),([\s\S]*?)\n {2}\}/g)]
     .map(([, id, body]) => {
       const field = (key: string) => body.match(new RegExp(`${key}: "((?:[^"\\\\]|\\\\.)*)"`))?.[1]
+      const rawTags = body.match(/tags:\s*\[([^\]]*)\]/)?.[1] ?? ''
+      const tags = [...rawTags.matchAll(/"([^"]+)"/g)].map((m) => m[1])
       const title = field('title') ?? ''
       const file = (field('image') ?? '').split('/').pop()?.replace(/\.[^.]+$/, '') ?? ''
       return {
@@ -90,6 +93,7 @@ function readProjects(): ProjectEntry[] {
         name: title.split(' — ')[0],
         year: field('year') ?? '',
         description: field('description') ?? '',
+        tags,
         link: field('link'),
         image: `/ProjectImages/web/${encodeURIComponent(file)}`,
         handbook: /isHandbook: true/.test(body),
@@ -110,7 +114,7 @@ function getProjectSchemaType(p: ProjectEntry): { type: string; category?: strin
   if (lower.includes('progressive web app') || lower.includes('pwa') || lower.includes('web utility') || lower.includes('workspace')) {
     return { type: 'WebApplication', category: 'Productivity' }
   }
-  if (lower.includes('e-commerce') || lower.includes('storefront') || lower.includes('platform') || lower.includes('studio')) {
+  if (lower.includes('e-commerce') || lower.includes('storefront') || lower.includes('platform') || lower.includes('studio') || lower.includes('scheduler')) {
     return { type: 'WebApplication', category: 'BusinessApplication' }
   }
   return { type: 'CreativeWork' }
@@ -189,12 +193,25 @@ function jsonLd(route: Route, projects: ProjectEntry[]) {
       addressRegion: 'Kerala',
       addressCountry: 'IN',
     },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: 10.5276,
+      longitude: 76.2144,
+    },
     areaServed: [
       { '@type': 'City', name: 'Thrissur' },
       { '@type': 'City', name: 'Kochi' },
       { '@type': 'AdministrativeArea', name: 'Kerala' },
     ],
     founder: { '@id': person['@id'] },
+    slogan: 'Custom websites, tailored CRM & personalized CMS at the best direct-developer price',
+    serviceType: [
+      'Custom Website Development',
+      'Custom CRM Development',
+      'Personalized CMS Development',
+      'E-Commerce Development',
+      'Progressive Web Apps',
+    ],
     description: `Premier developer for custom websites, bespoke CRM platforms, and personalized CMS systems in Thrissur & Kochi, Kerala at the best available price. High-speed, scalable web solutions without agency markups or recurring per-user SaaS license fees.`,
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
@@ -202,26 +219,32 @@ function jsonLd(route: Route, projects: ProjectEntry[]) {
       itemListElement: [
         {
           '@type': 'Offer',
+          url: `${SITE}/contact`,
           itemOffered: {
             '@type': 'Service',
             name: 'Custom & Personalized CRM Systems',
             description: 'Tailored Customer Relationship Management software built to your exact business workflow at the best price, with zero recurring per-user SaaS license fees.',
+            areaServed: ['Thrissur', 'Kochi', 'Kerala', 'India'],
           },
         },
         {
           '@type': 'Offer',
+          url: `${SITE}/contact`,
           itemOffered: {
             '@type': 'Service',
             name: 'Personalized CMS Systems',
             description: 'Bespoke, lightweight Content Management Systems allowing teams to manage content seamlessly without bloated plugins or security vulnerabilities.',
+            areaServed: ['Thrissur', 'Kochi', 'Kerala', 'India'],
           },
         },
         {
           '@type': 'Offer',
+          url: `${SITE}/contact`,
           itemOffered: {
             '@type': 'Service',
             name: 'High-Performance Custom Websites',
             description: 'Fast, bespoke business and e-commerce websites built with modern stacks (React, Next.js, 3D Canvas) optimized for conversions and search rankings.',
+            areaServed: ['Thrissur', 'Kochi', 'Kerala', 'India'],
           },
         },
       ],
@@ -272,6 +295,7 @@ function jsonLd(route: Route, projects: ProjectEntry[]) {
           name: p.name,
           description: p.description,
           ...(p.link ? { url: p.link } : {}),
+          ...(p.tags.length > 0 ? { keywords: p.tags.join(', ') } : {}),
           image: `${SITE}${p.image}.webp`,
           dateCreated: p.year,
           creator: { '@id': person['@id'] },
@@ -366,7 +390,7 @@ function body(route: Route, projects: ProjectEntry[]) {
         return `<article>
           <h3>${heading}</h3>
           <img src="${p.image}-sm.webp" width="480" height="300" loading="lazy" alt="Screenshot of ${esc(p.name)}, a ${esc(p.year)} project by ${NAME}" />
-          <p>${esc(p.name)} (${esc(p.year)}). ${esc(p.description)}</p>
+          <p>${esc(p.name)} (${esc(p.year)}). ${esc(p.description)}${p.link ? '' : " Oops, can't show you this. This is quite confidential!"}</p>
         </article>`
       })
       .join('\n        ')
@@ -405,7 +429,7 @@ function body(route: Route, projects: ProjectEntry[]) {
         ${QUOTES.map(({ text, client }) => `<li>${esc(client)}: "${esc(text)}"</li>`).join('\n        ')}
       </ul>
       <h2>What results has ${NAME}'s work produced?</h2>
-      <p>GLIA, the offline-first event app ${NAME} built for an international neuroscience conference, handled more than 1.2 million Firestore reads. ThreadPath Collective, the storefront he built for a Canadian streetwear brand, holds the number one organic Google ranking. ALFRED, his desktop AI assistant, performs on-device OCR in under 150 ms. GLIA also validated more than 2,275 QR food coupons across the event.</p>
+      <p>GLIA, the offline-first event app ${NAME} built for an international neuroscience conference, handled more than 1.2 million Firestore reads and validated more than 2,275 QR food coupons. ThreadPath Collective, the storefront he built for a Canadian streetwear brand, holds the number one organic Google ranking and is featured in Google AI Overviews. The Whisky Business (Thrissur) holds #1 and #3 Google rankings with 34% click-through from AI Overviews. ALFRED, his desktop AI assistant, performs on-device OCR in under 150 ms.</p>
       <h2>How can I work with ${NAME}?</h2>
       <p>${contactLine} See <a href="/">the projects ${NAME} has shipped</a> or <a href="/contact">all contact details</a>.</p>
       ${updated}
@@ -445,17 +469,29 @@ function body(route: Route, projects: ProjectEntry[]) {
 
 // ---- Generated text files ----------------------------------------------------------------
 
-function sitemap() {
-  const urls = ['/', '/about', '/contact', '/privacy']
-    .map((path) => `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${TODAY}</lastmod>\n  </url>`)
+function sitemap(projects: ProjectEntry[]) {
+  const projectImages = projects
+    .map(
+      (p) =>
+        `    <image:image>\n      <image:loc>${SITE}${p.image}.webp</image:loc>\n      <image:title>${esc(p.name)} — ${NAME}</image:title>\n      <image:caption>${esc(p.description)}</image:caption>\n    </image:image>`,
+    )
     .join('\n')
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`
+  const entries = [
+    `  <url>\n    <loc>${SITE}/</loc>\n    <lastmod>${TODAY}</lastmod>\n${projectImages}\n  </url>`,
+    `  <url>\n    <loc>${SITE}/about</loc>\n    <lastmod>${TODAY}</lastmod>\n    <image:image>\n      <image:loc>${SITE}/ProjectImages/web/avatar.webp</image:loc>\n      <image:title>${NAME} — Web, Custom CRM &amp; CMS Developer in Thrissur &amp; Kochi</image:title>\n    </image:image>\n  </url>`,
+    `  <url>\n    <loc>${SITE}/contact</loc>\n    <lastmod>${TODAY}</lastmod>\n  </url>`,
+    `  <url>\n    <loc>${SITE}/privacy</loc>\n    <lastmod>${TODAY}</lastmod>\n  </url>`,
+  ].join('\n')
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries}\n</urlset>\n`
 }
 
 function llmsTxt(projects: ProjectEntry[], full: boolean) {
   const firstSentence = (text: string) => text.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? text
   const list = projects
-    .map((p) => `- [${p.name}](${p.link ?? SITE + '/'}): ${full ? p.description : firstSentence(p.description)} (${p.year})`)
+    .map((p) => {
+      const label = p.link ? `[${p.name}](${p.link})` : p.name
+      return `- ${label}: ${full ? p.description : firstSentence(p.description)} (${p.year})`
+    })
     .join('\n')
   const jobs = EXPERIENCE.map(([role, company, year]) => `- ${role} at ${company}, ${year}`).join('\n')
   return `# ${NAME} — Best Developer for Websites, Custom CRM & CMS Systems in Thrissur & Kochi
@@ -483,7 +519,7 @@ ${jobs}
 - Custom & Personalised CRM Systems: Lead pipelines, client databases, member management, and event operations built to exact business specifications without recurring per-seat license fees
 - Tailored CMS Platforms: Intuitive, high-speed content management systems tailored to marketing teams without bloated plugins or security vulnerabilities
 - High-Performance Websites & E-Commerce: Bespoke websites built with React, Next.js, and 3D Canvas, optimized for sub-second load times and top Google search rankings
-- Best Available Pricing: Direct engineering with transparent milestone-based budgets, delivering maximum ROI without agency markups
+- Best Available Pricing: Direct-to-developer pricing with transparent milestone-based budgets, delivering maximum ROI without agency markups
 - Frontend: React, Next.js, TypeScript, HTML5 canvas, 3D interfaces, progressive web apps
 - Backend: FastAPI, Node.js, Firestore, PostgreSQL, offline sync
 - AI agents: live voice and vision, local models, on-device OCR
@@ -492,7 +528,8 @@ ${jobs}
 ## Results
 
 - GLIA handled more than 1.2 million Firestore reads at an international neuroscience conference
-- ThreadPath Collective holds the number one organic Google ranking
+- ThreadPath Collective holds the number one organic Google ranking and is featured in Google AI Overviews
+- The Whisky Business (Thrissur) holds #1 and #3 Google rankings with 34% click-through from AI Overviews
 - ALFRED performs on-device OCR in under 150 ms
 - GLIA validated more than 2,275 QR food coupons across the event
 
@@ -541,7 +578,7 @@ function searchPages(): Plugin {
     },
     generateBundle() {
       const projects = readProjects()
-      this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemap() })
+      this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemap(projects) })
       this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt(projects, false) })
       this.emitFile({ type: 'asset', fileName: 'llms-full.txt', source: llmsTxt(projects, true) })
     },

@@ -24,9 +24,20 @@ export interface Project {
   link?: string;
   github?: string;
   isHandbook?: boolean;
+  confidential?: boolean;
 }
 
 export const PROJECTS_DATA: Project[] = [
+  {
+    id: 24,
+    title: "Aesthetic Content Scheduler",
+    category: "Projects",
+    year: "2026",
+    description: "Glassmorphic dark-mode content scheduler and workload analytics interface designed to unify task completion gauges, schedule adherence sparklines, activity streams, and delivery metrics in a serene atmospheric canvas. Shared strictly as a visual UI design study.",
+    tags: ["UI Design", "Dashboard", "Confidential"],
+    image: "./ProjectImages/AestheticScheduler.jpg",
+    confidential: true
+  },
   {
     id: 23,
     title: "Hytz — Creative & Marketing Studio",

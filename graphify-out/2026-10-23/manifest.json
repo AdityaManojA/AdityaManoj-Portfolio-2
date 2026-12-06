@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "my-portfolio/src/App.tsx": {
-    "mtime": 1792722308.2193754,
-    "seen": 1792722315.6629286,
-    "ast_hash": "5f9f7604b25869e49630da47242c4a7c",
+    "mtime": 1792723306.505565,
+    "seen": 1792723988.3817651,
+    "ast_hash": "9f6eb78b8df910b54c7e87b65cf97f84",
     "semantic_hash": ""
   },
   "my-portfolio/src/components/About.tsx": {
@@ -473,10 +473,22 @@
     "ast_hash": "0db0a2655316a0a28d0168a55b22ee79",
     "semantic_hash": ""
   },
-  "my-portfolio/src/components/LightCycle.tsx": {
-    "mtime": 1792722308.2193754,
-    "seen": 1792722315.6629286,
-    "ast_hash": "3fac54b9973d6821385793ccf2f8e986",
+  "my-portfolio/src/components/DriftCar.tsx": {
+    "mtime": 1792723230.6894336,
+    "seen": 1792723988.3817651,
+    "ast_hash": "a64476a7698c7e971889510f5f5ae0b7",
+    "semantic_hash": ""
+  },
+  "my-portfolio/src/components/DriftGarage.tsx": {
+    "mtime": 1792723276.0450695,
+    "seen": 1792723988.3817651,
+    "ast_hash": "8a39a4a86bd027f5825815501fb7c8a2",
+    "semantic_hash": ""
+  },
+  "my-portfolio/src/components/vehicles.ts": {
+    "mtime": 1792723669.361896,
+    "seen": 1792723988.3817651,
+    "ast_hash": "5a50d3eca95fbeb466541698ec3186e5",
     "semantic_hash": ""
   }
 }

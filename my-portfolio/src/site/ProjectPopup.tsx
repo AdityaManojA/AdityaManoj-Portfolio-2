@@ -198,10 +198,16 @@ export default function ProjectPopup({ project, name, subtitle, image, video, ta
             )}
             <p className="pop-d mu">{project.description}</p>
             <div className="pop-f">
-              {project.link && (
+              {project.link ? (
                 <a className="cta" href={project.link} target="_blank" rel="noopener noreferrer">
                   Visit site ↗
                 </a>
+              ) : (
+                project.confidential && (
+                  <p className="pop-secret mu" role="note">
+                    Oops, can&apos;t show you this. This is quite confidential!
+                  </p>
+                )
               )}
               <div className="pop-n">
                 <button type="button" onClick={() => onStep(-1)} aria-label="Previous project">
