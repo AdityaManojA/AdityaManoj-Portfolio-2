@@ -49,6 +49,16 @@ export const PROJECTS_DATA: Project[] = [
     link: "https://hytz.co.in/"
   },
   {
+    id: 25,
+    title: "Job Kurian — Official Artist Platform",
+    category: "Projects",
+    year: "2026",
+    description: "Official digital home and interactive discography for acclaimed singer-songwriter and playback artist Job Kurian. Engineered with an atmospheric dark editorial hero, custom CMS-driven music & discography archives, live booking flows for Job Kurian Live, and seamless streaming integrations.",
+    tags: ["Framer", "React", "Custom CMS", "Motion", "Editorial"],
+    image: "./ProjectImages/JobKurian.png",
+    link: "https://www.jobkurian.com/"
+  },
+  {
     id: 8,
     title: "ThreadPath Collective",
     category: "Projects",

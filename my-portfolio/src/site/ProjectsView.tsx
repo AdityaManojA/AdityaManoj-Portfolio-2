@@ -4,8 +4,8 @@ import ProjectPopup from './ProjectPopup';
 
 
 // The projects that lead the page, by id, in this order: Hytz, ThreadPath, The Whisky Business,
-// Pixel Spaces, Aesthetic Content Scheduler, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
-const LEAD = [23, 8, 11, 18, 24, 13, 22, 21, 1, 16];
+// Job Kurian, Pixel Spaces, Aesthetic Content Scheduler, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
+const LEAD = [23, 8, 11, 25, 18, 24, 13, 22, 21, 1, 16];
 const rank = (p: Project) => {
   const i = LEAD.indexOf(p.id);
   return i === -1 ? LEAD.length : i;
@@ -53,7 +53,7 @@ const PHONE_WIDTH = '(max-width: 720px)';
 const onPhone = () => window.matchMedia(PHONE_WIDTH).matches;
 
 // The list has a rhythm: client work is shown large, the small utilities share a row.
-const CLIENT_WORK = new Set([8, 11, 18]); // ThreadPath, The Whisky Business, Pixel Spaces
+const CLIENT_WORK = new Set([8, 11, 18, 25]); // ThreadPath, The Whisky Business, Pixel Spaces, Job Kurian
 const UTILITIES = new Set([12, 2, 5]); // Prompt-Ops, Retro QR Crafter, CSV to JSON
 const tileClass = (p: Project) =>
   ['tile', CLIENT_WORK.has(p.id) && 'big', UTILITIES.has(p.id) && 'small', hasPhoneCapture(p) && 'tall'].filter(Boolean).join(' ');
