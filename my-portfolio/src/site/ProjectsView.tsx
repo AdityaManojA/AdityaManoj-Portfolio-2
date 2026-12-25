@@ -4,8 +4,8 @@ import ProjectPopup from './ProjectPopup';
 
 
 // The projects that lead the page, by id, in this order: Hytz, ThreadPath, The Whisky Business,
-// Job Kurian, Pixel Spaces, Aesthetic Content Scheduler, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
-const LEAD = [23, 8, 11, 25, 18, 24, 13, 22, 21, 1, 16];
+// Job Kurian, Pixel Spaces, Hytz Scheduler, Hytz Hiring, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
+const LEAD = [23, 8, 11, 25, 18, 24, 26, 13, 22, 21, 1, 16];
 const rank = (p: Project) => {
   const i = LEAD.indexOf(p.id);
   return i === -1 ? LEAD.length : i;
@@ -512,6 +512,7 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
         name={shown ? shortName(shown) : ''}
         subtitle={shown ? subtitle(shown) : ''}
         image={shown ? (popupPhone ? phoneImage(shown.image) : webImage(shown.image, 'full')) : ''}
+        moreImages={(shown?.moreImages ?? []).map((src) => webImage(src, 'full'))}
         video={open ? (popupPhone ? phoneVideo(open.image) : previewVideo(open.image)) : null}
         tall={popupPhone}
         position={shown ? `${PROJECTS.indexOf(shown) + 1} / ${PROJECTS.length}` : ''}

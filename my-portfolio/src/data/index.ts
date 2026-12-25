@@ -21,6 +21,8 @@ export interface Project {
   description: string;
   tags: string[];
   image: string;
+  /** Further screens, shown in the popup under the description. */
+  moreImages?: string[];
   link?: string;
   github?: string;
   isHandbook?: boolean;
@@ -30,12 +32,23 @@ export interface Project {
 export const PROJECTS_DATA: Project[] = [
   {
     id: 24,
-    title: "Aesthetic Content Scheduler",
+    title: "Hytz Scheduler — Content Planning & Team Dashboard",
     category: "Projects",
     year: "2026",
-    description: "Glassmorphic dark-mode content scheduler and workload analytics interface designed to unify task completion gauges, schedule adherence sparklines, activity streams, and delivery metrics in a serene atmospheric canvas. Shared strictly as a visual UI design study.",
-    tags: ["UI Design", "Dashboard", "Confidential"],
-    image: "./ProjectImages/AestheticScheduler.jpg",
+    description: "The internal scheduler the Hytz creative team plans and delivers client content on. A live task board groups work by day with clients, assignees, deadlines, statuses and approvals, next to a calendar, client pages and a workload view. The dashboard tracks completion, on-time delivery and re-edits over time, and videos are reviewed in the app with comments on the exact frame. Screens show sample data.",
+    tags: ["React", "TypeScript", "Firebase", "Recharts", "Dashboard"],
+    image: "./ProjectImages/HytzScheduler.png",
+    moreImages: ["./ProjectImages/HytzScheduler-dashboard.png"],
+    confidential: true
+  },
+  {
+    id: 26,
+    title: "Hytz Hiring — Applicant Tracking Board",
+    category: "Projects",
+    year: "2026",
+    description: "Hiring pipeline that turns an inbox into a shared board. An automation reads applications from Gmail every five minutes, sorts them by role, files resumes and portfolios in Drive and updates the tracker sheet. The panel then reviews each candidate on a live board, with separate opinions, ratings and stages for every role applied for. Screens show sample data.",
+    tags: ["JavaScript", "Firebase", "Google Apps Script", "Gmail API", "Automation"],
+    image: "./ProjectImages/HytzHiring.png",
     confidential: true
   },
   {
