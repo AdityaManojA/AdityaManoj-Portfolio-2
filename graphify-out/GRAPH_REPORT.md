@@ -1,17 +1,17 @@
-# Graph Report - AdityaManoj-Portfolio-2  (2026-12-06)
+# Graph Report - AdityaManoj-Portfolio-2  (2026-12-26)
 
 ## Corpus Check
-- 61 files · ~156,796 words
+- 65 files · ~174,058 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 12 file(s) not represented in the graph (top: .css 4, (none) 3, .woff2 3)
+- Unclassified: 8 file(s) not represented in the graph (top: (none) 3, .woff2 3, .cache 1)
 
 ## Summary
-- 576 nodes · 787 edges · 40 communities (26 shown, 14 thin omitted)
+- 592 nodes · 810 edges · 40 communities (26 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 31 edges (avg confidence: 0.81)
 - Token cost: 540,824 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `afcc8637`
+- Built from commit: `a452360b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,6 +25,7 @@
 - Aditya Manoj — Master Portfolio Data Package
 - compilerOptions
 - Aditya Manoj (Author)
+- vite.config.ts
 - CSV_TO_JSON Converter Tool (delimiter + formatting options)
 - index.ts
 - Graphify + Antigravity Project Workflow & Setup Guide
@@ -49,7 +50,6 @@
 - 3. Projects Catalog (Ordered for Showcase)
 - Aditya Manoj CV (cv.pdf)
 - capture-previews.mjs
-- App.tsx
 - render-covers.sh
 - optimize-images.sh
 - ProjectsView.tsx
@@ -57,26 +57,26 @@
 ## God Nodes (most connected - your core abstractions)
 1. `react` - 28 edges
 2. `compilerOptions` - 20 edges
-3. `3. Projects Catalog (Ordered for Showcase)` - 20 edges
-4. `3. Projects Catalog (Ordered for Showcase)` - 20 edges
-5. `3. Projects Catalog (Ordered for Showcase)` - 20 edges
-6. `compilerOptions` - 18 edges
-7. `ScrollReveal()` - 17 edges
-8. `ProjectsView()` - 16 edges
-9. `🆕 5. What's New in Version 8 / Mark VIII (Stable Build · Windows)` - 12 edges
-10. `🦇 ALFRED — MARK-VIII (Wayne Protocol Edition)` - 11 edges
+3. `ProjectsView()` - 18 edges
+4. `compilerOptions` - 18 edges
+5. `ScrollReveal()` - 17 edges
+6. `renderTile()` - 10 edges
+7. `Hero()` - 10 edges
+8. `createSwarm()` - 10 edges
+9. `ProjectPopup()` - 9 edges
+10. `useUiSounds()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Landing page redesign (October 2026)` --references--> `RotatingWord()`  [INFERRED]
-  my-portfolio/README.md → my-portfolio/src/components/HeroMotion.tsx
 - `Landing page redesign (October 2026)` --references--> `CountUp()`  [INFERRED]
+  my-portfolio/README.md → my-portfolio/src/components/HeroMotion.tsx
+- `Landing page redesign (October 2026)` --references--> `RotatingWord()`  [INFERRED]
   my-portfolio/README.md → my-portfolio/src/components/HeroMotion.tsx
 - `theme-preference localStorage key` --conceptually_related_to--> `Release checklist`  [AMBIGUOUS]
   my-portfolio/index.html → my-portfolio/README.md
 - `file.svg - Vector-Traced 460x460 Image` --semantically_similar_to--> `Aditya.jpeg - Mirror-Selfie Profile Photo`  [AMBIGUOUS] [semantically similar]
   my-portfolio/src/data/Images/file.svg → my-portfolio/src/data/Images/Aditya.jpeg
-- `Props` --references--> `Project`  [EXTRACTED]
-  my-portfolio/src/site/ProjectPopup.tsx → my-portfolio/src/data/index.ts
+- `8-Bit-O-Matic (image pixelator)` --semantically_similar_to--> `Synthwave/Retro Neon Grid Aesthetic`  [INFERRED] [semantically similar]
+  my-portfolio/public/ProjectImages/8bit.png → my-portfolio/public/ProjectImages/CsvtoJson.png
 
 ## Import Cycles
 - None detected.
@@ -98,7 +98,7 @@ Nodes (44): 1️⃣ Method A: Interactive Graphical Wizard (Recommended), 🚀 1
 
 ### Community 1 - "react"
 Cohesion: 0.09
-Nodes (29): Landing page redesign (October 2026), DarkModeToggle(), ExploreModal(), ExploreModalProps, FLAGSHIP_ITEMS, FlagshipProject, FlagshipShowcase(), HandbookModal() (+21 more)
+Nodes (30): Landing page redesign (October 2026), DarkModeToggle(), ExploreModal(), ExploreModalProps, FLAGSHIP_ITEMS, FlagshipProject, FlagshipShowcase(), HandbookModal() (+22 more)
 
 ### Community 2 - "package.json"
 Cohesion: 0.06
@@ -128,13 +128,17 @@ Nodes (19): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib
 Cohesion: 0.14
 Nodes (18): handbook-graphic.svg - DevOps/SRE Handbook Cover, Aditya Manoj (Author), The DevOps, SRE & Cloud Infrastructure Handbook, Bare-Metal -> Linux Kernel -> K8s Control Plane -> SRE Observability Pipeline, Kubernetes, Dark Tech Project-Card Graphic Template (960x600, grid, corner markers, CTA pill), pfp.jpg - Full-Body Chibi Avatar Illustration, Cartoon Chibi Persona Avatar (glasses, black shirt, ID lanyard) (+10 more)
 
+### Community 9 - "vite.config.ts"
+Cohesion: 0.07
+Nodes (28): App(), View, viewFromLocation(), VIEWS, FAQ, QUOTES, AboutView(), EXPERIENCE (+20 more)
+
 ### Community 10 - "CSV_TO_JSON Converter Tool (delimiter + formatting options)"
 Cohesion: 0.20
 Nodes (10): 8bit.png (8-Bit-O-Matic screenshot), 8-Bit-O-Matic (image pixelator), CsvtoJson.png (CSV_TO_JSON converter screenshot), CSV_TO_JSON Converter Tool (delimiter + formatting options), Synthwave/Retro Neon Grid Aesthetic, GLIA.png (IAN 2025 conference admin dashboard screenshot), IAN 2025 Neuroscience Conference (Happening Now schedule), Indzita.png (IndZita landing page screenshot) (+2 more)
 
 ### Community 11 - "index.ts"
-Cohesion: 0.12
-Nodes (20): About(), Contact(), Gallery(), ProjectCard(), ProjectCardProps, Projects(), ProjectsProps, ScrollReveal() (+12 more)
+Cohesion: 0.14
+Nodes (17): About(), Contact(), Gallery(), Projects(), ProjectsProps, ScrollReveal(), ScrollRevealProps, Services() (+9 more)
 
 ### Community 13 - "Assistant Modes (Finder, Decision-making, Thought Coach, Learning, Co-Creative, Mentoring, Reflect & Relieve, Legal)"
 Cohesion: 0.40
@@ -169,8 +173,8 @@ Cohesion: 0.67
 Nodes (3): Meat.jpeg (Sensor Data table screenshot), MQ137 Ammonia Gas Sensor, Meat Spoilage Monitor (IoT ammonia sensing)
 
 ### Community 31 - "swarm.ts"
-Cohesion: 0.13
-Nodes (21): AboutView(), EXPERIENCE, NUMBERS, Skill(), AGENTS, createSwarm(), arm(), frame() (+13 more)
+Cohesion: 0.16
+Nodes (17): AGENTS, createSwarm(), arm(), frame(), replay(), restore(), startSection(), startVisibleSections() (+9 more)
 
 ### Community 32 - "3. Projects Catalog (Ordered for Showcase)"
 Cohesion: 0.06
@@ -181,23 +185,19 @@ Cohesion: 0.06
 Nodes (32): 0. Hytz — Creative & Marketing Studio, 10. GLIA — High-Throughput Event OS & PWA (IAN-2025), 11. Rochas Cafe, 12. The DevOps, SRE & Cloud Infrastructure Handbook, 13. Prompt-Ops Blueprints & AI Dataset Engine, 14. Retro QR Crafter, 15. CSV to JSON Converter, 16. Meat Spoilage Detection (+24 more)
 
 ### Community 37 - "capture-previews.mjs"
-Cohesion: 0.07
-Nodes (26): easeInOut(), imageDir, only, outDir, PHONE, proc, record(), root (+18 more)
-
-### Community 38 - "App.tsx"
-Cohesion: 0.21
-Nodes (10): App(), View, viewFromLocation(), VIEWS, FAQ, ContactView(), CopyButton(), Faq() (+2 more)
+Cohesion: 0.11
+Nodes (13): easeInOut(), imageDir, only, outDir, PHONE, proc, record(), root (+5 more)
 
 ### Community 39 - "render-covers.sh"
-Cohesion: 0.60
-Nodes (3): render(), scale(), render-covers.sh script
+Cohesion: 0.70
+Nodes (4): here(), render(), scale(), render-covers.sh script
 
 ### Community 41 - "ProjectsView.tsx"
-Cohesion: 0.11
-Nodes (28): QUOTES, RESULTS, Media(), ProjectPopup(), Props, baseName(), CLIENT_WORK, CLOUD (+20 more)
+Cohesion: 0.08
+Nodes (34): ProjectCardProps, Project, RESULTS, Media(), ProjectPopup(), Props, baseName(), CLIENT_WORK (+26 more)
 
 ## Ambiguous Edges - Review These
-- `Release checklist` → `theme-preference localStorage key`  [AMBIGUOUS]
+- `theme-preference localStorage key` → `Release checklist`  [AMBIGUOUS]
   my-portfolio/index.html · relation: conceptually_related_to
 - `Assistant Modes (Finder, Decision-making, Thought Coach, Learning, Co-Creative, Mentoring, Reflect & Relieve, Legal)` → `Flash Card Pal (Python/JS/Java quiz learning site)`  [AMBIGUOUS]
   my-portfolio/public/ProjectImages/Flashcard.png · relation: conceptually_related_to
@@ -206,14 +206,14 @@ Nodes (28): QUOTES, RESULTS, Media(), ProjectPopup(), Props, baseName(), CLIENT_
 
 ## Knowledge Gaps
 - **38 isolated node(s):** `Clinical Partners (RGCB, Karkinos, NIMHANS)`, `8bit.png (8-Bit-O-Matic screenshot)`, `CsvtoJson.png (CSV_TO_JSON converter screenshot)`, `GLIA.png (IAN 2025 conference admin dashboard screenshot)`, `Indzita.png (IndZita landing page screenshot)` (+33 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 309 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 318 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `react` to `package.json`, `useUiSounds.ts`, `DriftGarage.tsx`, `App.tsx`, `ProjectsView.tsx`, `index.ts`, `swarm.ts`?**
-  _High betweenness centrality (0.241) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `package.json`, `useUiSounds.ts`, `DriftGarage.tsx`, `vite.config.ts`, `index.ts`, `swarm.ts`, `ProjectsView.tsx`?**
+  _High betweenness centrality (0.246) - this node is a cross-community bridge._
 - **What connects `Clinical Partners (RGCB, Karkinos, NIMHANS)`, `8bit.png (8-Bit-O-Matic screenshot)`, `CsvtoJson.png (CSV_TO_JSON converter screenshot)` to the rest of the system?**
   _38 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `🆕 5. What's New in Version 8 / Mark VIII (Stable Build · Windows)` be split into smaller, more focused modules?**
@@ -221,12 +221,12 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `9. Site Implementation & Release Handoff` connect `Aditya Manoj — Master Portfolio Data Package` to `react`, `3. Projects Catalog (Ordered for Showcase)`?**
   _High betweenness centrality (0.090) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
-  _Cohesion score 0.08943089430894309 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08668076109936575 - nodes in this community are weakly interconnected._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
 
-- **What is the exact relationship between `Release checklist` and `theme-preference localStorage key`?**
+- **What is the exact relationship between `theme-preference localStorage key` and `Release checklist`?**
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
 - **What is the exact relationship between `Assistant Modes (Finder, Decision-making, Thought Coach, Learning, Co-Creative, Mentoring, Reflect & Relieve, Legal)` and `Flash Card Pal (Python/JS/Java quiz learning site)`?**
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._

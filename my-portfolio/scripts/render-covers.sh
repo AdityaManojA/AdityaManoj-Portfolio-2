@@ -2,6 +2,7 @@
 # Renders the designed images in scripts/covers/*.html to PNGs, using headless Edge or
 # Chrome:
 #   promptops.html -> public/ProjectImages/Promptops.png  (project tile, 1600 × 1000 at 2x)
+#   shiporhold.html -> public/ProjectImages/ShipOrHold.png (project tile, 1600 × 1000 at 2x)
 #   share.html     -> public/share-card.png                       (link-preview image, 1200 × 630)
 #   favicon.html   -> public/favicon-32/192/512.png and apple-touch-icon.png
 #                     (needs ffmpeg, to scale the 512px render down)
@@ -41,6 +42,7 @@ render() { # <cover name, with any ?query> <output file, relative to the project
 }
 
 render promptops public/ProjectImages/Promptops.png 1600 1000 2
+render shiporhold public/ProjectImages/ShipOrHold.png 1600 1000 2
 render share public/share-card.png 1200 630 1
 
 scale() { # <source png> <output file> <size>

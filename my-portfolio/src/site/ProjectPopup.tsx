@@ -9,6 +9,7 @@ interface Props {
   name: string;
   subtitle: string;
   image: string;
+  moreImages: string[];
   video: string | null;
   /** True when the media is a phone capture, which is shown taller. */
   tall: boolean;
@@ -54,7 +55,7 @@ function Media({ name, image, video }: { name: string; image: string; video: str
  * On touch: swipe down to close, swipe left or right for the next or previous project.
  * With a keyboard: Esc closes, the arrow keys step through the projects.
  */
-export default function ProjectPopup({ project, name, subtitle, image, video, tall, position, onClose, onStep }: Props) {
+export default function ProjectPopup({ project, name, subtitle, image, moreImages, video, tall, position, onClose, onStep }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const touch = useRef<{ x: number; y: number; at: number; axis: '' | 'x' | 'y' } | null>(null);
   // True once a touch has turned into a swipe, so the tap that ends it opens nothing.
@@ -197,6 +198,9 @@ export default function ProjectPopup({ project, name, subtitle, image, video, ta
               </figure>
             )}
             <p className="pop-d mu">{project.description}</p>
+            {moreImages.map((src, i) => (
+              <img key={src} className="pop-more" src={src} alt={`${name}, screen ${i + 2}`} loading="lazy" />
+            ))}
             <div className="pop-f">
               {project.link ? (
                 <a className="cta" href={project.link} target="_blank" rel="noopener noreferrer">

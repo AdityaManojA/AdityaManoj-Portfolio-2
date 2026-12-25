@@ -66,6 +66,18 @@ export const RESULTS: Record<number, [string, string][]> = {
     ['Bulk', 'QR codes from one Excel file'],
     ['2 ways', 'to scan: camera or file'],
   ],
+  // Ship or Hold
+  29: [
+    ['67', 'Claude skills'],
+    ['4 seats', 'on the board that votes'],
+    ['MIT', 'licensed, no API key'],
+  ],
+  // SEO Ranker
+  30: [
+    ['66', 'checks on every audit'],
+    ['22', 'agent skills'],
+    ['Zero', 'dependencies'],
+  ],
   // CSV to JSON Converter
   5: [
     ['Serverless', 'runs in the browser'],

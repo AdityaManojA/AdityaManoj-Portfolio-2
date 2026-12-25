@@ -21,6 +21,8 @@ export interface Project {
   description: string;
   tags: string[];
   image: string;
+  /** Further screens, shown in the popup under the description. */
+  moreImages?: string[];
   link?: string;
   github?: string;
   isHandbook?: boolean;
@@ -30,12 +32,23 @@ export interface Project {
 export const PROJECTS_DATA: Project[] = [
   {
     id: 24,
-    title: "Aesthetic Content Scheduler",
+    title: "Hytz Scheduler — Content Planning & Team Dashboard",
     category: "Projects",
     year: "2026",
-    description: "Glassmorphic dark-mode content scheduler and workload analytics interface designed to unify task completion gauges, schedule adherence sparklines, activity streams, and delivery metrics in a serene atmospheric canvas. Shared strictly as a visual UI design study.",
-    tags: ["UI Design", "Dashboard", "Confidential"],
-    image: "./ProjectImages/AestheticScheduler.jpg",
+    description: "The internal scheduler the Hytz creative team plans and delivers client content on. A live task board groups work by day with clients, assignees, deadlines, statuses and approvals, next to a calendar, client pages and a workload view. The dashboard tracks completion, on-time delivery and re-edits over time, and videos are reviewed in the app with comments on the exact frame. Screens show sample data.",
+    tags: ["React", "TypeScript", "Firebase", "Recharts", "Dashboard"],
+    image: "./ProjectImages/HytzScheduler.png",
+    moreImages: ["./ProjectImages/HytzScheduler-dashboard.png"],
+    confidential: true
+  },
+  {
+    id: 26,
+    title: "Hytz Hiring — Applicant Tracking Board",
+    category: "Projects",
+    year: "2026",
+    description: "Hiring pipeline that turns an inbox into a shared board. An automation reads applications from Gmail every five minutes, sorts them by role, files resumes and portfolios in Drive and updates the tracker sheet. The panel then reviews each candidate on a live board, with separate opinions, ratings and stages for every role applied for. Screens show sample data.",
+    tags: ["JavaScript", "Firebase", "Google Apps Script", "Gmail API", "Automation"],
+    image: "./ProjectImages/HytzHiring.png",
     confidential: true
   },
   {
@@ -77,6 +90,25 @@ export const PROJECTS_DATA: Project[] = [
     tags: ["PWA", "JavaScript", "Firebase", "HTML5", "CSS3"],
     image: "./ProjectImages/TerraCove.png",
     link: "https://terracove.web.app/"
+  },
+  {
+    id: 27,
+    title: "Monkey Business Productions — Film Studio Website",
+    category: "Projects",
+    year: "2026",
+    description: "Website for the Malayalam film and series banner of director Ahammed Khabeer and producer Hassan Rasheed. Visitors scroll along a street of the studio's posters and pick one up to read its credits. It also takes consented sign-ups for film news over RCS messaging, and runs with no build step and no dependencies.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Firebase"],
+    image: "./ProjectImages/MonkeyBusiness.png",
+    link: "https://monkeybusinessproductions.in/"
+  },
+  {
+    id: 28,
+    title: "29 September Works — Content Studio Website",
+    category: "Projects",
+    year: "2026",
+    description: "Website for an Indian content studio, launching soon. The page is framed like the woven border of a sari, with a single zari thread running through it and the studio's name set on a postage stamp. A fast static site in Astro, with Tamil letterforms as small accents.",
+    tags: ["Astro", "TypeScript", "Motion", "Editorial"],
+    image: "./ProjectImages/29September.png"
   },
   {
     id: 18,
@@ -188,6 +220,26 @@ export const PROJECTS_DATA: Project[] = [
     tags: ["JavaScript", "HTML", "Tailwind CSS", "Netlify"],
     image: "./ProjectImages/CsvtoJson.png",
     link: "https://csv-to-jsonconv.netlify.app/"
+  },
+  {
+    id: 29,
+    title: "Ship or Hold — Launch Checks for Claude",
+    category: "CS Projects",
+    year: "2026",
+    description: "Sixty-seven open-source Claude skills that tell a founder whether to ship or hold: is this a business, and does the product work. Every check records its evidence, a small Python tool computes the verdict from it, and a four-seat board debates the result and votes.",
+    tags: ["Python", "Claude Code", "AI Agents", "Open Source"],
+    image: "./ProjectImages/ShipOrHold.png",
+    link: "https://github.com/AdityaManojA/ship-or-hold"
+  },
+  {
+    id: 30,
+    title: "SEO Ranker — Open-Source SEO Toolkit",
+    category: "CS Projects",
+    year: "2026",
+    description: "An SEO toolkit for any website, covering classic, AI and local search. The audit engine is plain Python with no dependencies or API keys: it crawls a site, runs 66 checks and returns a score anyone can reproduce, with the evidence behind each finding. 22 agent skills add the judgement a script cannot.",
+    tags: ["Python", "SEO", "AI Search", "Open Source"],
+    image: "./ProjectImages/SeoRanker.png",
+    link: "https://github.com/AdityaManojA/Seo-Ranker-Open-Source"
   }
 ];
 
