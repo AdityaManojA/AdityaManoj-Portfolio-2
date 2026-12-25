@@ -30,7 +30,7 @@ const AVAILABILITY = 'Taking projects from December'
 const TODAY = new Date().toISOString().slice(0, 10)
 
 // The same lead order the page uses (see LEAD in src/site/ProjectsView.tsx).
-const LEAD = [23, 8, 11, 25, 18, 24, 26, 13, 22, 21, 1, 16]
+const LEAD = [23, 8, 11, 25, 27, 18, 28, 24, 26, 13, 22, 21, 1, 16]
 
 const EXPERIENCE = [
   ['Lead systems engineer, GLIA Event OS', 'Rajiv Gandhi Centre for Biotechnology', '2025'],

@@ -123,6 +123,9 @@ button:focus-visible, a:focus-visible { outline: 1px solid var(--sel); outline-o
 .tile-cap .sf { font-size: 15px; }
 .tile-cap .yr { white-space: nowrap; }
 .tile-cap .go { color: var(--fg); }
+/* The button under the grid that opens the rest of the projects. */
+.grid[hidden] { display: none; }
+.more-b { margin: -46px 0 60px; text-align: center; }
 /* Project popup: the preview on a loop, what the project achieved, and the way to the site. */
 html:has(.pop[open]) { overflow: hidden; }
 .pop {

@@ -4,8 +4,8 @@ import ProjectPopup from './ProjectPopup';
 
 
 // The projects that lead the page, by id, in this order: Hytz, ThreadPath, The Whisky Business,
-// Job Kurian, Pixel Spaces, Hytz Scheduler, Hytz Hiring, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
-const LEAD = [23, 8, 11, 25, 18, 24, 26, 13, 22, 21, 1, 16];
+// Job Kurian, Monkey Business, Pixel Spaces, 29 September Works, Hytz Scheduler, Hytz Hiring, IndZita, Levern, TerraCove, GLIA, ALFRED. The rest follow in data order.
+const LEAD = [23, 8, 11, 25, 27, 18, 28, 24, 26, 13, 22, 21, 1, 16];
 const rank = (p: Project) => {
   const i = LEAD.indexOf(p.id);
   return i === -1 ? LEAD.length : i;
@@ -15,7 +15,9 @@ const rank = (p: Project) => {
 // (Array.prototype.sort is stable, so equal ranks keep their data order.)
 const PROJECTS = PROJECTS_DATA.filter((p) => !p.isHandbook).sort((a, b) => rank(a) - rank(b));
 // The cloud shows real screenshots only, not the vector placeholder graphics.
-const CLOUD = PROJECTS.filter((p) => !p.image.endsWith('.svg')).slice(0, 12);
+const CLOUD = PROJECTS.filter((p) => !p.image.endsWith('.svg')).slice(0, 14);
+// These wait behind the "More projects" button under the grid.
+const MORE = new Set([29, 30]); // Ship or Hold, SEO Ranker
 
 const shortName = (p: Project) => p.title.split(' — ')[0];
 const subtitle = (p: Project) => p.title.split(' — ')[1] ?? p.tags.slice(0, 3).join(', ');
@@ -53,7 +55,7 @@ const PHONE_WIDTH = '(max-width: 720px)';
 const onPhone = () => window.matchMedia(PHONE_WIDTH).matches;
 
 // The list has a rhythm: client work is shown large, the small utilities share a row.
-const CLIENT_WORK = new Set([8, 11, 18, 25]); // ThreadPath, The Whisky Business, Pixel Spaces, Job Kurian
+const CLIENT_WORK = new Set([23, 8, 11, 18, 25, 27, 28]); // Hytz, ThreadPath, The Whisky Business, Pixel Spaces, Job Kurian, Monkey Business, 29 September Works
 const UTILITIES = new Set([12, 2, 5]); // Prompt-Ops, Retro QR Crafter, CSV to JSON
 const tileClass = (p: Project) =>
   ['tile', CLIENT_WORK.has(p.id) && 'big', UTILITIES.has(p.id) && 'small', hasPhoneCapture(p) && 'tall'].filter(Boolean).join(' ');
@@ -105,6 +107,8 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
   const hero = useRef<HTMLDivElement>(null);
   const cloud = useRef<HTMLDivElement>(null);
   const grid = useRef<HTMLDivElement>(null);
+  const moreGrid = useRef<HTMLDivElement>(null);
+  const [moreOpen, setMoreOpen] = useState(false);
   const caption = useRef<HTMLParagraphElement>(null);
   const dragged = useRef(0);
   const [open, setOpen] = useState<Project | null>(null);
@@ -197,7 +201,7 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
     const onScroll = () => {
       const dy = window.scrollY - lastScroll;
       lastScroll = window.scrollY;
-      if (!still) velocity += Math.max(-0.02, Math.min(0.02, dy * 0.0002));
+      if (!still && raf) velocity += Math.max(-0.02, Math.min(0.02, dy * 0.0002));
     };
     heroEl.addEventListener('pointerdown', onDown);
     heroEl.addEventListener('pointermove', onMove);
@@ -255,9 +259,15 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
       });
       raf = requestAnimationFrame(draw);
     };
-    raf = requestAnimationFrame(draw);
+    // Drawing stops while the cloud is scrolled out of sight, to spare the battery.
+    const onScreen = new IntersectionObserver((entries) => {
+      cancelAnimationFrame(raf);
+      raf = entries[entries.length - 1].isIntersecting ? requestAnimationFrame(draw) : 0;
+    });
+    onScreen.observe(heroEl);
 
     return () => {
+      onScreen.disconnect();
       cancelAnimationFrame(raf);
       heroEl.removeEventListener('pointerdown', onDown);
       heroEl.removeEventListener('pointermove', onMove);
@@ -272,7 +282,8 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
   useEffect(() => {
     const gridEl = grid.current;
     if (!gridEl) return;
-    const tiles = Array.from(gridEl.children);
+    // The tiles behind "More projects" are not displayed, so they only reveal once it is opened.
+    const tiles = [...gridEl.children, ...(moreGrid.current?.children ?? [])];
 
     // Previews are skipped for visitors who asked for less motion or less data.
     const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
@@ -353,6 +364,67 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
   // On a phone the popup shows the phone capture too, where there is one.
   const popupPhone = !!shown && hasPhoneCapture(shown) && onPhone();
 
+  const renderTile = (p: Project, i: number) => {
+    const video = previewVideo(p.image);
+    const body = (
+      <>
+        <div className="im">
+          <picture>
+            {hasPhoneCapture(p) && <source media={PHONE_WIDTH} srcSet={phoneImage(p.image)} />}
+            <img
+              src={webImage(p.image, 'full')}
+              alt={`${shortName(p)} — ${subtitle(p)} built by Aditya Manoj`}
+              loading={i < 2 ? 'eager' : 'lazy'}
+              fetchPriority={i === 0 ? 'high' : undefined}
+              decoding="async"
+            />
+          </picture>
+          {video && (
+            <video
+              data-src={video}
+              data-src-phone={hasPhoneCapture(p) ? phoneVideo(p.image) : undefined}
+              muted
+              loop
+              playsInline
+              preload="none"
+              aria-hidden="true"
+            />
+          )}
+        </div>
+        <div className="tile-cap">
+          <div>
+            <h2>{shortName(p)}</h2>
+            <p className="sf">{subtitle(p)}</p>
+          </div>
+          <span className="mu yr">
+            {p.year}
+            <span className="go" aria-hidden="true"> +</span>
+          </span>
+        </div>
+      </>
+    );
+    // Every tile opens the popup. One with a live site stays a real link underneath,
+    // for crawlers and for opening in a new tab.
+    return p.link ? (
+      <a
+        key={p.id}
+        id={`project-${p.id}`}
+        className={tileClass(p)}
+        href={p.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-haspopup="dialog"
+        onClick={(e) => onTile(e, p)}
+      >
+        {body}
+      </a>
+    ) : (
+      <button key={p.id} id={`project-${p.id}`} type="button" className={tileClass(p)} aria-haspopup="dialog" onClick={(e) => onTile(e, p)}>
+        {body}
+      </button>
+    );
+  };
+
   return (
     <main>
       <div className="hero" ref={hero}>
@@ -395,66 +467,15 @@ export default function ProjectsView({ onContact }: { onContact: () => void }) {
       </p>
 
       <div className="grid" ref={grid}>
-        {PROJECTS.map((p, i) => {
-          const video = previewVideo(p.image);
-          const body = (
-            <>
-              <div className="im">
-                <picture>
-                  {hasPhoneCapture(p) && <source media={PHONE_WIDTH} srcSet={phoneImage(p.image)} />}
-                  <img
-                    src={webImage(p.image, 'full')}
-                    alt={`${shortName(p)} — ${subtitle(p)} built by Aditya Manoj`}
-                    loading={i < 2 ? 'eager' : 'lazy'}
-                    fetchPriority={i === 0 ? 'high' : undefined}
-                    decoding="async"
-                  />
-                </picture>
-                {video && (
-                  <video
-                    data-src={video}
-                    data-src-phone={hasPhoneCapture(p) ? phoneVideo(p.image) : undefined}
-                    muted
-                    loop
-                    playsInline
-                    preload="none"
-                    aria-hidden="true"
-                  />
-                )}
-              </div>
-              <div className="tile-cap">
-                <div>
-                  <h2>{shortName(p)}</h2>
-                  <p className="sf">{subtitle(p)}</p>
-                </div>
-                <span className="mu yr">
-                  {p.year}
-                  <span className="go" aria-hidden="true"> +</span>
-                </span>
-              </div>
-            </>
-          );
-          // Every tile opens the popup. One with a live site stays a real link underneath,
-          // for crawlers and for opening in a new tab.
-          return p.link ? (
-            <a
-              key={p.id}
-              id={`project-${p.id}`}
-              className={tileClass(p)}
-              href={p.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-haspopup="dialog"
-              onClick={(e) => onTile(e, p)}
-            >
-              {body}
-            </a>
-          ) : (
-            <button key={p.id} id={`project-${p.id}`} type="button" className={tileClass(p)} aria-haspopup="dialog" onClick={(e) => onTile(e, p)}>
-              {body}
-            </button>
-          );
-        })}
+        {PROJECTS.filter((p) => !MORE.has(p.id)).map(renderTile)}
+      </div>
+      <div className="more-b">
+        <button type="button" className="faq-b" aria-expanded={moreOpen} aria-controls="more-projects" onClick={() => setMoreOpen((o) => !o)}>
+          <span aria-hidden="true">{moreOpen ? '–' : '+'}</span> {moreOpen ? 'Fewer projects' : 'More projects'}
+        </button>
+      </div>
+      <div className="grid" id="more-projects" ref={moreGrid} hidden={!moreOpen}>
+        {PROJECTS.filter((p) => MORE.has(p.id)).map((p) => renderTile(p, PROJECTS.indexOf(p)))}
       </div>
 
       <section className="seo-band" aria-label="Services in Thrissur and Kochi">

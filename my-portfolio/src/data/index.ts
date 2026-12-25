@@ -92,6 +92,25 @@ export const PROJECTS_DATA: Project[] = [
     link: "https://terracove.web.app/"
   },
   {
+    id: 27,
+    title: "Monkey Business Productions — Film Studio Website",
+    category: "Projects",
+    year: "2026",
+    description: "Website for the Malayalam film and series banner of director Ahammed Khabeer and producer Hassan Rasheed. Visitors scroll along a street of the studio's posters and pick one up to read its credits. It also takes consented sign-ups for film news over RCS messaging, and runs with no build step and no dependencies.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Firebase"],
+    image: "./ProjectImages/MonkeyBusiness.png",
+    link: "https://monkeybusinessproductions.in/"
+  },
+  {
+    id: 28,
+    title: "29 September Works — Content Studio Website",
+    category: "Projects",
+    year: "2026",
+    description: "Website for an Indian content studio, launching soon. The page is framed like the woven border of a sari, with a single zari thread running through it and the studio's name set on a postage stamp. A fast static site in Astro, with Tamil letterforms as small accents.",
+    tags: ["Astro", "TypeScript", "Motion", "Editorial"],
+    image: "./ProjectImages/29September.png"
+  },
+  {
     id: 18,
     title: "Pixel Spaces — 3D Visualisation Studio",
     category: "Projects",
@@ -201,6 +220,26 @@ export const PROJECTS_DATA: Project[] = [
     tags: ["JavaScript", "HTML", "Tailwind CSS", "Netlify"],
     image: "./ProjectImages/CsvtoJson.png",
     link: "https://csv-to-jsonconv.netlify.app/"
+  },
+  {
+    id: 29,
+    title: "Ship or Hold — Launch Checks for Claude",
+    category: "CS Projects",
+    year: "2026",
+    description: "Sixty-seven open-source Claude skills that tell a founder whether to ship or hold: is this a business, and does the product work. Every check records its evidence, a small Python tool computes the verdict from it, and a four-seat board debates the result and votes.",
+    tags: ["Python", "Claude Code", "AI Agents", "Open Source"],
+    image: "./ProjectImages/ShipOrHold.png",
+    link: "https://github.com/AdityaManojA/ship-or-hold"
+  },
+  {
+    id: 30,
+    title: "SEO Ranker — Open-Source SEO Toolkit",
+    category: "CS Projects",
+    year: "2026",
+    description: "An SEO toolkit for any website, covering classic, AI and local search. The audit engine is plain Python with no dependencies or API keys: it crawls a site, runs 66 checks and returns a score anyone can reproduce, with the evidence behind each finding. 22 agent skills add the judgement a script cannot.",
+    tags: ["Python", "SEO", "AI Search", "Open Source"],
+    image: "./ProjectImages/SeoRanker.png",
+    link: "https://github.com/AdityaManojA/Seo-Ranker-Open-Source"
   }
 ];
 
